@@ -1,6 +1,6 @@
-# 免费大模型全家桶
+# 薅羊毛之免费 tokens
 
-把各厂商的免费大模型额度领到自己账号里，再装一个自动换线小软件，AI 助手干活优先用免费的，一家限流自动换下一家。**不用付费、不用绑卡。**
+AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**不用付费、不用绑卡。**
 
 数据核实日期：2026-12-19（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 5 家，下面的家数会随更新变化。
 
@@ -81,7 +81,7 @@ docker run -d --name freellmapi --restart unless-stopped \
 
 ## 第三步：接进你的 AI 助手
 
-任何支持 OpenAI 兼容接口的 agent（Hermes、OpenClaw 等），把 provider 指向本地换线软件：
+任何支持 OpenAI 兼容接口的 agent（Hermes、WorkBuddy、OpenClaw 等），把 provider 指向本地换线软件：
 
 ```yaml
 base_url: http://127.0.0.1:3001/v1
