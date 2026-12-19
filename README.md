@@ -2,7 +2,7 @@
 
 AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**不用付费、不用绑卡。**
 
-数据核实日期：2026-12-19（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 8 家（魔搭、百炼、千帆为 2026-12-19 新增并实测），下面的家数会随更新变化。
+数据核实日期：2026-12-19（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 9 家（魔搭、百炼、千帆、讯飞为 2026-12-19 新增并实测），下面的家数会随更新变化。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -53,9 +53,9 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 入口：https://open.bigmodel.cn
 - 接入：BaseURL `https://open.bigmodel.cn/api/paas/v4`，模型 `glm-4.7-flash`
 
-### 5. AMD Radeon Token Factory — 每日 $5
+### 5. AMD Radeon Token Factory — 每日免费额度（点数制）
 
-- 额度：每日 $5 成本上限 + 60 RPM（北京时间零点重置）；完善资料得 100 积分，用 1 分兑换解锁建 Key
+- 额度：每日免费额度按点数发放、以控制台显示为准（我们账号实测约 $5 成本上限口径，因账号而异）+ 60 RPM（北京时间零点重置）；完善资料得 100 积分，用 1 分兑换解锁建 Key
 - 入口：https://developer.amd.com.cn/radeon/tokenfactory
 - 接入：BaseURL `https://developer.amd.com.cn/radeon/api/v1`，模型 `DeepSeek-V4-Flash`
 
@@ -72,8 +72,9 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 额度：首次开通自动发放 60 多个模型各 100 万免费 tokens（以控制台实际为准），有效期约 90 天（从开通日起算、按模型各算）
 - 门槛：阿里云账号须实名；只在华北2（北京）地域生效，控制台先切地域
 - 入口：https://bailian.console.aliyun.com ，开通后到 API Key 页建 `sk-` 开头的 Key
-- 接入：BaseURL `https://dashscope.aliyuncs.com/compatible-mode/v1`
+- 接入：BaseURL `https://dashscope.aliyuncs.com/compatible-mode/v1`，模型填控制台免费额度页带蓝色额度条的（如 `kimi-k3.1-pro`、`qwen4-max`）
 - ⚠️ 重要：开通后立刻打开「免费额度用完即停」开关（默认关）——不开的话，免费额度用完会自动转按量扣费
+- ⚠️ 模型 ID 坑：`deepseek-v4.1-flash-1017`、`deepseek-v4-pro`、`kimi-k3` 等模型的免费额度已于 2026-11-15 下架，新用户一分额度都没有，照抄旧教程填它会直接按量扣费。填模型 ID 前，先在控制台免费额度页确认该模型有额度条
 
 ### 8. 百度千帆 — 首次开通送 100 万（2026-12-19 实测）
 
@@ -82,11 +83,19 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 接入：BaseURL `https://qianfan.baidubce.com/v2`，模型 `ernie-light-dt-1.0`
 - ⚠️ 注意：千帆没有「用完即停」开关——后付费保持关闭、盯着用量别超，超了可能扣费
 
+### 9. 科大讯飞星火 Spark-X2.6 — 新用户送 10 亿（2026-12-19 实测）
+
+- 额度：新用户免费领 10 亿 tokens，每人限领一次，领取后 31 天内有效（我们 2026-12-19 领取、到 2027-01-19）
+- 门槛：讯飞星辰 MaaS 账号须实名；领取时先建 API Key 绑定额度
+- 入口：https://maas.xfyun.cn/ ，模型广场找 Spark-X2.6 点「立即领取」
+- 接入：BaseURL `https://maas-api.cn-huabei-1.xf-yun.com/v2`，模型 `spark-x2.6`
+- 实测：工具调用 8/8、零限流，中文写作干净；推理型偏慢（一篇改写约 20 秒），适合写作与日常、不适合抢速度的活
+- 放心项：领取须知写明额度用完或到期后服务自动停用，不会自动转按量扣费（后付费不开就不会扣）
+
 ### 排队候选（还没实测，想试自己领）
 
 以下为 2026-12-19 新核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
 
-- **科大讯飞星火 X2.6**：新用户送 10 亿 tokens（领取后 31 天有效）；入口 https://maas.xfyun.cn/ 。⚠️ 领取弹窗默认勾选「额度用尽后自动切换为按量计费」，领取时务必取消
 - **书生 Intern AI**（上海 AI 实验室）：免费模型可调（intern-s2 等）；入口 https://intern-ai.org.cn/
 - **商汤 SenseNova Token Plan**：公测期免费（付费档将上线，趁窗口用）；入口 https://www.sensenova.cn/token-plan ，接入 `https://token.sensenova.cn/v1`
 - **美团 LongCat**：实名送 1000 万 tokens（30 天有效）；入口 https://longcat.chat/ ，接入 `https://api.longcat.chat/openai`
@@ -116,8 +125,13 @@ docker run -d --name freellmapi --restart unless-stopped \
 
 建两条换线链（限流/报错自动换下一家）：
 
-- **高峰链 auto:peak**（后台批处理，先烧快到期的）：七牛 → 魔搭 → AMD → Agnes → 智谱 → TokenHub → 百炼 → 千帆
-- **交互链 auto:interactive**（日常对话，稳字当头）：魔搭 → Agnes → TokenHub → 百炼 → 千帆
+- **高峰链 auto:peak**（后台批处理，先烧快到期的）：七牛 → 魔搭 → AMD → Agnes → 智谱 → TokenHub → 讯飞
+- **交互链 auto:interactive**（日常对话，稳字当头）：魔搭 → Agnes → TokenHub → 讯飞
+
+上面默认链只放「额度用完自动停、不会扣费」的家。**百炼和千帆先别放进默认链**，确认防扣费设置后再作为进阶可选加到链尾：
+
+- **百炼**：先在控制台把「免费额度用完即停」批量开启（默认关），并确认你填的模型 ID 在免费额度页有额度条（1017 等已下架模型新用户无额度），再加进链
+- **千帆**：没有「用完即停」开关，先确认「按量后付费」未开通、余额为 0，并盯着用量（用到八成报警、九成五停用），再加进链
 
 （顺序是参考：把快到期的排前面先烧掉、把稳定的排前面保体验，按你领到的家数增减即可。）
 

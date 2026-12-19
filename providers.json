@@ -70,7 +70,7 @@
         "DeepSeek-V4-Flash"
       ],
       "name": "AMD Radeon Token Factory",
-      "notes": "适合当天烧完的日更与批处理活",
+      "notes": "每日免费额度按点数发放、以控制台显示为准（实测账号约$5成本上限口径，因账号而异）；适合当天烧完的日更与批处理活",
       "signup_url": "https://developer.amd.com.cn/radeon/tokenfactory",
       "status": "verified",
       "verified_at": "2026-12-18"
@@ -95,12 +95,11 @@
       "free_quota": "开通自动发 60 多个模型各 100 万免费 tokens（以控制台实际为准）",
       "id": "aliyun-bailian",
       "models": [
-        "deepseek-v4.1-flash-1017",
         "kimi-k3.1-pro",
         "qwen4-max"
       ],
       "name": "阿里云百炼",
-      "notes": "务必开启「免费额度用完即停」，否则额度用完自动转按量扣费；仅北京地域生效",
+      "notes": "务必开启「免费额度用完即停」，否则额度用完自动转按量扣费；模型ID以控制台免费额度页蓝色额度条为准，deepseek-v4.1-flash-1017等已下架模型新用户无免费额度、照抄直接按量扣费；确认防扣费设置后再加入自动切换链；仅北京地域生效",
       "signup_url": "https://bailian.console.aliyun.com",
       "status": "verified",
       "verified_at": "2026-12-19"
@@ -114,24 +113,24 @@
         "ernie-light-dt-1.0"
       ],
       "name": "百度千帆",
-      "notes": "无「用完即停」开关，后付费保持关闭、盯用量；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
+      "notes": "无「用完即停」开关，后付费保持关闭、盯用量；确认后付费未开通后再加入自动切换链；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
       "signup_url": null,
       "status": "verified",
       "verified_at": "2026-12-19"
     },
     {
-      "base_url": null,
+      "base_url": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
       "deadline": "领取后 31 天",
       "free_quota": "Spark-X2.6 新用户送 10 亿 tokens（每用户限 1 次）",
       "id": "xfyun-spark-x26",
       "models": [
-        "Spark-X2.6"
+        "spark-x2.6"
       ],
       "name": "科大讯飞星火 X2.6（星辰 MaaS）",
-      "notes": "候选未实测；领取弹窗默认勾选自动转按量计费，领取时务必取消",
+      "notes": "2026-12-19实测入池：新用户送10亿tokens、领取后31天有效，工具调用8/8、零限流，推理型偏慢；额度用完或到期服务自动停用，不会自动转按量扣费",
       "signup_url": "https://maas.xfyun.cn/",
-      "status": "candidate",
-      "verified_at": null
+      "status": "verified",
+      "verified_at": "2026-12-19"
     },
     {
       "base_url": "https://discovery-api.intern-ai.org.cn/v1",
