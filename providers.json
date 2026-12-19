@@ -92,7 +92,7 @@
     {
       "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
       "deadline": "按模型各算（开通后约 90 天起）",
-      "free_quota": "开通自动发 70 多个模型各 100 万免费 tokens（以控制台实际为准）",
+      "free_quota": "开通自动发 60 多个模型各 100 万免费 tokens（以控制台实际为准）",
       "id": "aliyun-bailian",
       "models": [
         "deepseek-v4.1-flash-1017",
@@ -106,18 +106,118 @@
       "verified_at": "2026-12-19"
     },
     {
-      "base_url": null,
-      "deadline": "开通后 3 个月",
-      "free_quota": "首次开通自动发免费额度（当前有额度模型以控制台为准），约 3 个月有效",
+      "base_url": "https://qianfan.baidubce.com/v2",
+      "deadline": "2027-03-19",
+      "free_quota": "首次开通自动发免费额度；ernie-light-dt-1.0 送 100 万 tokens（以控制台为准）",
       "id": "baidu-qianfan",
       "models": [
-        "ERNIE-5.5-Flash-Preview",
-        "ERNIE-Light-DT-1.0"
+        "ernie-light-dt-1.0"
       ],
       "name": "百度千帆",
-      "notes": "实测中；无「用完即停」开关，后付费保持关闭、盯用量",
+      "notes": "无「用完即停」开关，后付费保持关闭、盯用量；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
       "signup_url": null,
-      "status": "verifying",
+      "status": "verified",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "base_url": null,
+      "deadline": "领取后 31 天",
+      "free_quota": "Spark-X2.6 新用户送 10 亿 tokens（每用户限 1 次）",
+      "id": "xfyun-spark-x26",
+      "models": [
+        "Spark-X2.6"
+      ],
+      "name": "科大讯飞星火 X2.6（星辰 MaaS）",
+      "notes": "候选未实测；领取弹窗默认勾选自动转按量计费，领取时务必取消",
+      "signup_url": "https://maas.xfyun.cn/",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": "https://discovery-api.intern-ai.org.cn/v1",
+      "deadline": null,
+      "free_quota": "免费模型可调（额度以控制台为准）",
+      "id": "intern-ai",
+      "models": [
+        "intern-s2",
+        "Agents-A1",
+        "Sage-A1.5",
+        "Atria-Dawn"
+      ],
+      "name": "书生 Intern AI（上海 AI 实验室）",
+      "notes": "候选未实测；官方文档证工具调用可用（须保持 thinking_mode）",
+      "signup_url": "https://intern-ai.org.cn/",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": "https://token.sensenova.cn/v1",
+      "deadline": "公测期（未公布截止）",
+      "free_quota": "公测期免费（Free 档 ¥0/月，额度以控制台为准）",
+      "id": "sensenova",
+      "models": [
+        "SenseNova 6.9 Flash",
+        "SenseNova U1.6 Lite"
+      ],
+      "name": "商汤 SenseNova Token Plan",
+      "notes": "候选未实测；付费档将上线，趁公测窗口用",
+      "signup_url": "https://www.sensenova.cn/token-plan",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": "https://api.longcat.chat/openai",
+      "deadline": "赠额 30 天",
+      "free_quota": "实名送 1000 万 tokens；邀请双方各 +1000 万",
+      "id": "meituan-longcat",
+      "models": [
+        "LongCat-2.5"
+      ],
+      "name": "美团 LongCat",
+      "notes": "候选未实测；Cache 命中免消耗",
+      "signup_url": "https://longcat.chat/",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": null,
+      "deadline": "限免（未公布截止）",
+      "free_quota": "MiniCPM-V-4.7 与 MiniCPM-OCR 两款视觉模型限时免费",
+      "id": "modelbest",
+      "models": [
+        "MiniCPM-V-4.7",
+        "MiniCPM-OCR"
+      ],
+      "name": "面壁 ModelBest",
+      "notes": "候选未实测；视觉模型，作看图/OCR 备选",
+      "signup_url": "https://modelbest.cn/",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": null,
+      "deadline": "注册窗至 2026-12-31；注册后 30 天",
+      "free_quota": "新客注册送 1000 万 tokens（GLM-5.3-Flash）",
+      "id": "scnet",
+      "models": [
+        "GLM-5.3-Flash"
+      ],
+      "name": "国家超算互联网 SCNet",
+      "notes": "候选未实测；赠额用完自动扣现金余额，不充值、用完前停用",
+      "signup_url": "https://www.scnet.cn/home/subject/maas/index.html",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": null,
+      "deadline": "领取窗至 2026-12-31；领取后 30 天",
+      "free_quota": "新户 2500 万 tokens 免费体验（以控制台为准）",
+      "id": "chinamobile-moma",
+      "models": [],
+      "name": "中国移动 MoMA（移动云 MaaS）",
+      "notes": "候选未实测；官方页未直读，领取时在控制台核对",
+      "signup_url": "https://ecloud.10086.cn/portal/product/MaaS",
+      "status": "candidate",
       "verified_at": null
     }
   ],
