@@ -1,0 +1,125 @@
+{
+  "description": "各厂商免费大模型额度清单（机器可读版）。由免费 tokens 猎手每日扫描维护：新额度加入、过期撤下。额度为厂商公开规则，可能调整，以官方页为准。",
+  "homepage": "https://github.com/wlkerwong-boop/free-llm-family-bucket",
+  "license": "MIT",
+  "name": "薅羊毛之免费tokens — 免费大模型额度数据",
+  "providers": [
+    {
+      "base_url": "https://api.qnaigc.com/v1",
+      "deadline": "2026-12-31",
+      "free_quota": "实名后每日 1 亿 Token（每日 0 点重置）；新用户另有 300 万全模型包",
+      "id": "qiniu-conatus",
+      "models": [
+        "qiniu/conatus-free"
+      ],
+      "name": "七牛云 Conatus",
+      "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包",
+      "signup_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "status": "verified",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "deadline": "领取截止 2026-12-31；已领额度有效期以控制台为准",
+      "free_quota": "34 个模型各 100 万 Tokens（主账号每模型领一次）",
+      "id": "tencent-tokenhub",
+      "models": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "name": "腾讯云 TokenHub",
+      "notes": "国内站地址；未开后付费时额度用尽自动停",
+      "signup_url": "https://console.cloud.tencent.com/tokenhub",
+      "status": "verified",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "deadline": null,
+      "free_quota": "核心模型免费（官方 FAQ 称无限期，政策可变）；免费用户 RPM 动态调整",
+      "id": "agnes",
+      "models": [
+        "agnes-3.0-flash"
+      ],
+      "name": "Agnes AI",
+      "notes": "常驻免费底座，适合常规单线与长上下文",
+      "signup_url": "https://platform.agnes-ai.cn",
+      "status": "verified",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "deadline": null,
+      "free_quota": "Flash 系列免费（官方标 0 元）；新用户另赠 2000 万 tokens",
+      "id": "zhipu-bigmodel",
+      "models": [
+        "glm-4.7-flash"
+      ],
+      "name": "智谱 BigModel",
+      "notes": "免费池并发低、晚高峰易限流，适合单线后台任务",
+      "signup_url": "https://open.bigmodel.cn",
+      "status": "verified",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+      "deadline": null,
+      "free_quota": "每日 $5 成本上限内免费调用，60 RPM",
+      "id": "amd-radeon",
+      "models": [
+        "DeepSeek-V4-Flash"
+      ],
+      "name": "AMD Radeon Token Factory",
+      "notes": "适合当天烧完的日更与批处理活",
+      "signup_url": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "status": "verified",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "base_url": "https://api-inference.modelscope.cn/v1",
+      "deadline": null,
+      "free_quota": "每日 250 魔粒（登录 200＋绑阿里云 50）；标准档 1 魔粒/次，约 250 次/天",
+      "id": "modelscope",
+      "models": [
+        "Qwen/Qwen3.8-27B"
+      ],
+      "name": "魔搭 ModelScope",
+      "notes": "需绑定已实名阿里云账号；令牌选细粒度、只给推理 API 权限",
+      "signup_url": "https://modelscope.cn",
+      "status": "verified",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "deadline": "按模型各算（开通后约 90 天起）",
+      "free_quota": "开通自动发 70 多个模型各 100 万免费 tokens（以控制台实际为准）",
+      "id": "aliyun-bailian",
+      "models": [
+        "deepseek-v4.1-flash-1017",
+        "kimi-k3.1-pro",
+        "qwen4-max"
+      ],
+      "name": "阿里云百炼",
+      "notes": "务必开启「免费额度用完即停」，否则额度用完自动转按量扣费；仅北京地域生效",
+      "signup_url": "https://bailian.console.aliyun.com",
+      "status": "verified",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "base_url": null,
+      "deadline": "开通后 3 个月",
+      "free_quota": "首次开通自动发免费额度（当前有额度模型以控制台为准），约 3 个月有效",
+      "id": "baidu-qianfan",
+      "models": [
+        "ERNIE-5.5-Flash-Preview",
+        "ERNIE-Light-DT-1.0"
+      ],
+      "name": "百度千帆",
+      "notes": "实测中；无「用完即停」开关，后付费保持关闭、盯用量",
+      "signup_url": null,
+      "status": "verifying",
+      "verified_at": null
+    }
+  ],
+  "updated_at": "2026-12-19"
+}

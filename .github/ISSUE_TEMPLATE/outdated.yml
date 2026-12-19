@@ -1,0 +1,17 @@
+name: 额度已过期/规则变了
+description: 清单里哪家的额度领不到了或规则变了？
+title: "[过期] "
+labels: ["outdated"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: 哪一家
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 发生了什么（附官方页截图或链接更好）
+    validations:
+      required: true

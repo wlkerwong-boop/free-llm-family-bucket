@@ -1,0 +1,27 @@
+name: 补充新免费额度
+description: 发现了新的免费大模型额度？告诉我们，核实后加进清单
+title: "[新额度] "
+labels: ["new-provider"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: 厂商/平台名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方活动/注册链接
+    validations:
+      required: true
+  - type: textarea
+    id: quota
+    attributes:
+      label: 免费额度规则（多少、多久、要不要绑卡/实名）
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: 你实测过吗？（模型名、接入地址、限流情况，有多少写多少）
