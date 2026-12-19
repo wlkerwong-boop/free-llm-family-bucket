@@ -64,13 +64,13 @@
     {
       "base_url": "https://developer.amd.com.cn/radeon/api/v1",
       "deadline": null,
-      "free_quota": "每日 $5 成本上限内免费调用，60 RPM",
+      "free_quota": "每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；账户级限流每分钟 20 次（官方文档口径）",
       "id": "amd-radeon",
       "models": [
         "DeepSeek-V4-Flash"
       ],
       "name": "AMD Radeon Token Factory",
-      "notes": "每日免费额度按点数发放、以控制台显示为准（实测账号约$5成本上限口径，因账号而异）；适合当天烧完的日更与批处理活",
+      "notes": "每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档账户级限流每分钟20次（60秒滑动窗口）、每Key 30次/分钟，实际以更严者为准；适合当天烧完的日更与批处理活",
       "signup_url": "https://developer.amd.com.cn/radeon/tokenfactory",
       "status": "verified",
       "verified_at": "2026-12-18"
