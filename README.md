@@ -2,7 +2,7 @@
 
 AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，日常使用不用付费。**
 
-数据核实日期：2026-12-19（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 9 家（魔搭、百炼、千帆、讯飞为 2026-12-19 新增并实测），下面的家数会随更新变化。
+数据核实日期：2026-12-20（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 9 家，下面的家数会随更新变化。2026-12-20 更新：排队候选新增 Requesty、BazaarLink 两家国外免费层，移动 MoMA 补限流提醒，七牛补 Nemotron 3 Ultra 免费版消息（实测中）。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -32,6 +32,7 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 入口：https://www.qiniu.com/ai/free-models/conatus-2026
 - 接入：BaseURL `https://api.qnaigc.com/v1`，模型 `qiniu/conatus-free`
 - 注意：限流较重，适合后台任务；资源包用完会自动转按量扣费，只调 `conatus-free` 不扣包，余额为 0 时别超包使用
+- 顺带消息：七牛模型广场另有 Nemotron 3 Ultra 免费版（实名可调、100 万上下文，额度以控制台为准），我们正在实测工具调用，测过再补进接入说明
 
 ### 2. 腾讯云 TokenHub — 34 个模型各 100 万
 
@@ -94,16 +95,18 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 ### 排队候选（还没实测，想试自己领）
 
-以下为 2026-12-19 新核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
+以下为 2026-12-19 至 12-20 核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
 
 - **书生 Intern AI**（上海 AI 实验室）：免费模型可调（intern-s2 等）；入口 https://intern-ai.org.cn/
-- **商汤 SenseNova Token Plan**：公测期免费（付费档将上线，趁窗口用）；入口 https://www.sensenova.cn/token-plan ，接入 `https://token.sensenova.cn/v1`
+- **商汤 SenseNova Token Plan**：公测期免费（付费档将上线，趁窗口用；第三方口径每 5 小时 60000 点、每周 600000 点，以控制台为准）；入口 https://www.sensenova.cn/token-plan ，接入 `https://token.sensenova.cn/v1`
 - **美团 LongCat**：实名送 1000 万 tokens（30 天有效）；入口 https://longcat.chat/ ，接入 `https://api.longcat.chat/openai`
 - **面壁 ModelBest**：两款视觉模型限时免费（看图/OCR 备选）；入口 https://modelbest.cn/
 - **国家超算互联网 SCNet**：新客送 1000 万 tokens，**2026-12-31 前**注册（30 天有效）；入口 https://www.scnet.cn/home/subject/maas/index.html 。⚠️ 赠额用完会自动扣现金余额——不充值、用完前停用
-- **中国移动 MoMA**：新户 2500 万 tokens，**2026-12-31 前**领取（移动云控制台模型广场/体验中心，领取时核对额度与自动付费设置）
+- **中国移动 MoMA**：新户 2500 万 tokens，**2026-12-31 前**领取（移动云控制台模型广场/体验中心）。⚠️ 第三方转述限流每分钟 3000 tokens（官方原文未直读），属实则不适合长上下文的 agent 长请求，领取时先在控制台核对限流与自动付费设置
+- **Requesty**（国外网关）：免费层每天 200 次请求、免绑卡，零成本模型约 4 个轮换；入口 https://www.requesty.ai/ ，接入 `https://router.requesty.ai/v1` 。⚠️ 标 Training Permitted 的免费模型会用你的内容训练——避开这类模型、按 Key 关闭日志，只放非敏感的活
+- **BazaarLink**（国外网关）：免费层每天 60 加权单位（长输入耗更多）、免绑卡；入口 https://bazaarlink.ai/free ，接入 `https://api.bazaarlink.ai/v1` 。量小，优先开 ZDR 零留存 Key，只放非敏感的活
 
-不推荐（2026-12-19 核实后撤下）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估。
+不推荐（核实后撤下）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续。
 
 ---
 

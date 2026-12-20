@@ -13,7 +13,7 @@
         "qiniu/conatus-free"
       ],
       "name": "七牛云 Conatus",
-      "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包",
+      "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包。另：模型广场有 Nemotron 3 Ultra 免费版（实名可调，额度以控制台为准，维护者实测中）",
       "signup_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "status": "verified",
       "verified_at": "2026-12-18"
@@ -152,7 +152,7 @@
     {
       "base_url": "https://token.sensenova.cn/v1",
       "deadline": "公测期（未公布截止）",
-      "free_quota": "公测期免费（Free 档 ¥0/月，额度以控制台为准）",
+      "free_quota": "公测期免费（Free 档 ¥0/月；第三方口径每 5 小时 60000 Points/每周 600000 Points，以控制台为准）",
       "id": "sensenova",
       "models": [
         "SenseNova 6.9 Flash",
@@ -214,11 +214,39 @@
       "id": "chinamobile-moma",
       "models": [],
       "name": "中国移动 MoMA（移动云 MaaS）",
-      "notes": "候选未实测；官方页未直读，领取时在控制台核对",
+      "notes": "候选未实测；第三方转述限流 3000 tokens/分钟（官方原文未直读），属实则不适合长上下文 agent 长请求，领取时在控制台核对限流与自动付费设置",
       "signup_url": "https://ecloud.10086.cn/portal/product/MaaS",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": "https://router.requesty.ai/v1",
+      "deadline": "无（免费层常驻，免费模型名单轮换）",
+      "free_quota": "免费层每天 200 次请求，免绑卡（零成本模型约 4 个，以模型库实时页为准）",
+      "id": "requesty",
+      "models": [],
+      "name": "Requesty",
+      "notes": "候选未实测；标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活",
+      "signup_url": "https://www.requesty.ai/",
+      "status": "candidate",
+      "verified_at": null
+    },
+    {
+      "base_url": "https://api.bazaarlink.ai/v1",
+      "deadline": "无固定截止（免费模型轮换）",
+      "free_quota": "免费层每天 60 加权单位（长输入耗更多）、10 RPM、并发 2，免绑卡",
+      "id": "bazaarlink",
+      "models": [
+        "Qwen3.7 Flash",
+        "DeepSeek Flash Free",
+        "Nemotron 3.5 Lightning"
+      ],
+      "name": "BazaarLink",
+      "notes": "候选未实测；聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小",
+      "signup_url": "https://bazaarlink.ai/free",
       "status": "candidate",
       "verified_at": null
     }
   ],
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }
