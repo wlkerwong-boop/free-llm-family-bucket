@@ -13,7 +13,7 @@
     "qiniu/conatus-free"
    ],
    "name": "七牛云 Conatus",
-   "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包。另：模型广场有 Nemotron 3 Ultra 免费版（实名可调，额度以控制台为准，维护者实测中）",
+   "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包。另：模型广场有 Nemotron 3 Ultra 免费版（实名可调，额度以控制台为准；维护者 2026-12-20 至 12-21 实测调用一直 502 上游不可用、未调通，暂不接入）",
    "signup_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
    "status": "verified",
    "verified_at": "2026-12-18"
