@@ -97,7 +97,7 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 以下为 2026-12-19 至 12-21 核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
 
-- **书生 Intern AI**（上海 AI 实验室）：免费模型可调（intern-s2 等）；入口 https://intern-ai.org.cn/
+- **书生 Intern AI**（上海 AI 实验室）：免费模型可调（intern-s2 等）；入口 https://intern-ai.org.cn/ 。⚠️ 2026-12-21 实测：工具调用 7/8（给当前日期后 8/8）、摘要慢（112s）、写作陷入计数循环未出终稿；实测 API 基址 `https://chat.intern-ai.org.cn/api/v1`；**旧入口 2027-01-26 停用，之前须迁书生·端砚 `https://discovery-api.intern-ai.org.cn/v1` 重取 Key**
 - **商汤 SenseNova Token Plan**：公测期免费（付费档将上线，趁窗口用；第三方口径积分已翻倍为每 5 小时 120000 点、每周 1200000 点，官方未公布固定数字，以控制台为准）；入口 https://www.sensenova.cn/token-plan ，接入 `https://token.sensenova.cn/v1`
 - **美团 LongCat**：实名送 1000 万 tokens（30 天有效）；入口 https://longcat.chat/ ，接入 `https://api.longcat.chat/openai`
 - **面壁 ModelBest**：两款视觉模型限时免费（看图/OCR 备选）；入口 https://modelbest.cn/
