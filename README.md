@@ -2,7 +2,7 @@
 
 AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，日常使用不用付费。**
 
-数据核实日期：2026-12-21（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 9 家，下面的家数会随更新变化。2026-12-21 更新：排队候选新增 OrcaRouter（国外网关、免费两款模型每天各 50 次，须绑定有历史的 GitHub 账号）与点点 AI dots（小红书 dots3-note 免费体验中，官方文档证支持工具调用）；商汤 SenseNova 免费积分翻倍为每 5 小时 12 万、每周 120 万（第三方口径，以控制台为准）；SCNet 补 0.1 元首单包消息（自愿购买）；金山云星流「每模型送 100 万」核实中（防扣费设置未核清前先不列领取步骤）。
+数据核实日期：2026-12-22（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 13 家，下面的家数会随更新变化。2026-12-22 更新：书生 Intern、商汤 SenseNova、美团 LongCat、国家超算 SCNet 四家已实测接入（商汤须先申请邀请码、SCNet 注册窗到 12-31）；排队候选新增 Inferaft（国外网关，DeepSeek V4.1 Flash 每天免费 500 万 tokens、无套餐无绑卡，到 2027-03-30，数据条款未核清、只放非敏感的活）；金山云星流「每模型送 100 万」仍核实中（防扣费设置未核清前先不列领取步骤）。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -93,22 +93,48 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 实测：工具调用 8/8、零限流，中文写作干净；推理型偏慢（一篇改写约 20 秒），适合写作与日常、不适合抢速度的活
 - 放心项：领取须知写明额度用完或到期后服务自动停用，不会自动转按量扣费（后付费不开就不会扣）
 
+### 10. 书生 Intern AI — 每月入/出各 9000 万（2026-12-21 实测）
+
+- 额度：免费流控每月输入 9000 万 + 输出 9000 万 tokens（按月重置），每分钟 30 次请求
+- 入口：https://intern-ai.org.cn/ ，注册后在控制台建 Key
+- 接入：BaseURL `https://chat.intern-ai.org.cn/api/v1`，模型 `intern-s2`
+- 注意：思考默认开、回复偏慢，适合后台批处理；写作类活实测不稳。原入口 2027-01-26 起停用、迁「书生·端砚」，到时须重新取 Key
+
+### 11. 商汤 SenseNova — 公测免费积分池（2026-12-21 实测）
+
+- 额度：Free 公测版 ¥0/月，通用积分池每 5 小时 12 万、每周 120 万积分（控制台实测，公测结束时间未公布）
+- 门槛：新账号须注册邀请码——先填官方内测申请问卷，收到邀请码邮件后再注册建 Key（我们 2026-12-21 申请当天收到）
+- 入口：https://www.sensenova.cn/token-plan
+- 接入：BaseURL `https://token.sensenova.cn/v1`，模型 `sensenova-6.8-flash`
+- 注意：推理较重，调用时 max_tokens 留足（建议 4096 以上），不然正文可能被思考吃空
+
+### 12. 美团 LongCat — 实名送 1000 万 + 每日 500 万（2026-12-21 实测）
+
+- 额度：实名赠 1000 万 tokens（30 天有效）；LongCat-2.6-Flash-Preview 另有每日 500 万免费额度（北京时间 0 点重置）
+- 入口：https://longcat.chat/ ，实名后在控制台建 Key
+- 接入：BaseURL `https://api.longcat.chat/openai/v1`，模型 `LongCat-2.6-Flash-Preview`
+- 放心项：预充值制、余额为 0 时额度用完自动停，不绑卡不会扣费（别充值）
+
+### 13. 国家超算互联网 SCNet — 新客送 1000 万（2026-12-21 实测）
+
+- 额度：新客注册送 1000 万 tokens（GLM-5.3-Flash，30 天有效），**2026-12-31 前**注册
+- 入口：https://www.scnet.cn/home/subject/maas/index.html
+- 接入：BaseURL `https://api.scnet.cn/api/llm/v1`，模型 `GLM-5.3-Flash`
+- ⚠️ 重要：官方明示赠额用完后自动扣现金余额——绝不充值、盯着用量、用完前停用。另有新客 0.1 元首单包（6 款模型每账号限购一次、30 天有效），愿不愿意花这 0.1 元自己定，买了同样守「用完前停用」；首单包须用它专属的 Key 调用，别和免费包的 Key 混用
+
 ### 排队候选（还没实测，想试自己领）
 
-以下为 2026-12-19 至 12-21 核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
+以下为 2026-12-19 至 12-22 核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
 
-- **书生 Intern AI**（上海 AI 实验室）：免费模型可调（intern-s2 等）；入口 https://intern-ai.org.cn/ 。⚠️ 2026-12-21 实测：工具调用 7/8（给当前日期后 8/8）、摘要慢（112s）、写作陷入计数循环未出终稿；实测 API 基址 `https://chat.intern-ai.org.cn/api/v1`；**旧入口 2027-01-26 停用，之前须迁书生·端砚 `https://discovery-api.intern-ai.org.cn/v1` 重取 Key**
-- **商汤 SenseNova Token Plan**：公测期免费（付费档将上线，趁窗口用；第三方口径积分已翻倍为每 5 小时 120000 点、每周 1200000 点，官方未公布固定数字，以控制台为准）；入口 https://www.sensenova.cn/token-plan ，接入 `https://token.sensenova.cn/v1`
-- **美团 LongCat**：实名送 1000 万 tokens（30 天有效）；入口 https://longcat.chat/ ，接入 `https://api.longcat.chat/openai`
+- **Inferaft**（国外网关，2026-12-22 新增）：DeepSeek V4.1 Flash 每天免费 500 万 tokens（入+出合计，北京时间 08:00 重置），无套餐无绑卡，至 2027-03-30；Google 登录注册，入口 https://inferaft.com/ ，接入 `https://inferaft.com/v1`，模型 `deepseek-v4.1-flash`。⚠️ 绝不订阅套餐（自动续费）、绝不充值；数据训练/留存条款未核清，只放非敏感的活；免费档 2 并发、忙时排队
 - **面壁 ModelBest**：两款视觉模型限时免费（看图/OCR 备选）；入口 https://modelbest.cn/
-- **国家超算互联网 SCNet**：新客送 1000 万 tokens，**2026-12-31 前**注册（30 天有效）；入口 https://www.scnet.cn/home/subject/maas/index.html 。⚠️ 赠额用完会自动扣现金余额——不充值、用完前停用。另有新客 0.1 元首单包（6 款模型合计约 3.3 亿 tokens、每账号限购一次、30 天有效），愿不愿意花这 0.1 元自己定，买了同样守「用完前停用」
 - **中国移动 MoMA**：新户 2500 万 tokens，**2026-12-31 前**领取（移动云控制台模型广场/体验中心）。⚠️ 第三方转述限流每分钟 3000 tokens（官方原文未直读），属实则不适合长上下文的 agent 长请求，领取时先在控制台核对限流与自动付费设置
 - **Requesty**（国外网关）：免费层每天 200 次请求、免绑卡，零成本模型约 4 个轮换；入口 https://www.requesty.ai/ ，接入 `https://router.requesty.ai/v1` 。⚠️ 标 Training Permitted 的免费模型会用你的内容训练——避开这类模型、按 Key 关闭日志，只放非敏感的活
 - **BazaarLink**（国外网关）：免费层每天 60 加权单位（长输入耗更多）、免绑卡；入口 https://bazaarlink.ai/free ，接入 `https://api.bazaarlink.ai/v1` 。量小，优先开 ZDR 零留存 Key，只放非敏感的活
 - **OrcaRouter**（国外网关）：免费两款模型（DeepSeek V4.1 Flash 1214 与 GLM-5.3 Flash 的 -free 版），每款每天 50 次、免绑卡；入口 https://www.orcarouter.ai ，接入 `https://api.orcarouter.ai/v1` 。门槛：账号须绑定一个有使用历史的 GitHub 账号才解锁免费档；官方称自身不保存不训练你的内容、上游模型商按各自条款，只放非敏感的活。⚠️ 模型 ID 必须带 `-free` 后缀，去掉后缀会按付费计费；免费档另有单请求长度上限（数字未公布），长请求可能被拒，适合短任务
 - **点点 AI dots**（小红书）：dots3-note-prev 免费体验中（官方文档写明当前暂不收费、恢复收费前提前告知，没公布截止日），512K 上下文、多模态输入，官方文档确认支持工具调用；手机号验证码或小红书扫码登录建 Key，入口 https://dots.ai/platform ，接入 `https://note3-prev-api.askdiandian.com` 。⚠️ 鉴权头用 `api-key` 不是常见的 Bearer，接入时注意；限流每分钟 60 次
 
-不推荐（核实后撤下）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束。
+不推荐（核实后撤下）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
 
 ---
 
