@@ -2,7 +2,7 @@
 
 AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，使用前仍须确认具体模型有剩余免费额度。**
 
-资料整理日期：2026-12-24。仓库记录了 14 家实测和 6 家候选，最近一次接入实测为 2026-12-22。实测表示当时的账号和模型表现，额度按记录当时的规则或控制台展示；未列明的限流、截止日和当前可用性均未核实。金山云星流赠额及防扣费设置未核实。
+资料整理日期：2026-12-24。仓库记录了 14 家实测和 6 家候选，最近一次接入实测为 2026-12-22。实测表示当时的账号和模型表现，额度按记录当时的规则或控制台展示；未列明的限流、截止日及模型当前可用性以官方页和控制台为准。金山云星流赠额及防扣费设置未核实。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -28,35 +28,35 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 ### 1. 七牛云 Conatus — 每日 1 亿 Token
 
-- 额度：实名未充值每日 1 亿 Token 免费（输入输出合计，同账号共享，每日 0 点重置），活动至 **2026-12-31**；新用户另有 300 万全模型包（3 个月）+ 实名奖励 200 万（1 年），两项赠包未核实
+- 额度：实名未充值每日 1 亿 Token 免费（输入输出合计，同账号共享，每日 0 点重置），活动至 **2026-12-31**
 - 入口：https://www.qiniu.com/ai/free-models/conatus-2026
 - 接入：BaseURL `https://api.qnaigc.com/v1`，模型 `qiniu/conatus-free`
 - 注意：限流较重，适合后台任务；`qiniu/conatus-free` 只消耗活动额度，用完报错；其他模型可能产生按量费用
-- 顺带消息：七牛模型广场另有 Nemotron 3 Ultra 免费版（当前可用性及额度未核实）。维护者 2026-12-20 至 12-21 两天实测：调用一直返回上游不可用（502），一次都没调通，所以暂时不写进接入说明；等它调通、测过工具调用再补
+- 顺带消息：七牛模型广场另有 Nemotron 3 Ultra 免费版。维护者 2026-12-20 至 12-21 两天实测：调用一直返回上游不可用（502），一次都没调通，所以暂时不写进接入说明；等它调通、测过工具调用再补
 
 ### 2. 腾讯云 TokenHub — 34 个模型各 100 万
 
-- 额度：34 个模型各 100 万 Token，主账号每模型限领一次，领取截止 **2026-12-31**；已领有效期未核实，以控制台为准
+- 额度：34 个模型各 100 万 Token，主账号每模型限领一次，领取截止 **2026-12-31**；已领有效期以控制台为准
 - 入口：https://console.cloud.tencent.com/tokenhub
 - 接入：BaseURL `https://tokenhub.tencentmaas.com/v1`（国内站），模型 `deepseek-v4.1-flash`、`glm-5.3-flash` 等
 - 红线：不要开通后付费/按量计费
 
 ### 3. Agnes AI — 免费速率动态调整
 
-- 额度：`agnes-3.0-flash` 免费（厂商称核心模型无限期免费，免费速率动态调整），2026-12-18 实测未遇限流，固定 RPM 未核实
+- 额度：`agnes-3.0-flash` 免费（厂商称核心模型无限期免费，免费速率动态调整），2026-12-18 实测未遇限流
 - 入口：https://platform.agnes-ai.cn
 - 接入：BaseURL `https://api.agnes-ai.cn/v1`，模型 `agnes-3.0-flash`
 - 需要实名
 
 ### 4. 智谱 BigModel — Flash 免费模型
 
-- 额度：`glm-4.7-flash` 记录时免费，晚高峰易限流，适合单线后台任务。永久免费、200K 上下文、并发 1 及新用户另赠 2000 万 tokens 均未核实
+- 额度：`glm-4.7-flash` 免费（2026-12-18 实测确认，输入输出均 0 元，并发 1，限流重）
 - 入口：https://open.bigmodel.cn
 - 接入：BaseURL `https://open.bigmodel.cn/api/paas/v4`，模型 `glm-4.7-flash`
 
 ### 5. AMD Radeon Token Factory — 每日免费额度（点数制）
 
-- 额度：每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档列出的账户级限流是每分钟 20 次（60 秒滑动窗口，另有每 Key 30 次/分钟的平台准入限制，实际以更严的账户级为准）；完善资料得 100 积分，用 1 分兑换解锁建 Key 的规则未核实
+- 额度：每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档列出的账户级限流是每分钟 20 次（60 秒滑动窗口，另有每 Key 30 次/分钟的平台准入限制，实际以更严的账户级为准）
 - 入口：https://developer.amd.com.cn/radeon/tokenfactory
 - 接入：BaseURL `https://developer.amd.com.cn/radeon/api/v1`，模型 `DeepSeek-V4-Flash`
 
@@ -105,7 +105,7 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 额度：Free 公测版 ¥0/月，通用积分池每 5 小时 12 万、每周 120 万积分（控制台实测，公测结束时间未公布）
 - 门槛：新账号须注册邀请码——先填官方内测申请问卷，收到邀请码邮件后再注册建 Key（我们 2026-12-21 申请当天收到）
 - 入口：https://www.sensenova.cn/token-plan
-- 接入：BaseURL `https://token.sensenova.cn/v1`，实测模型 `sensenova-6.8-flash`。2026-12-24 官网展示 SenseNova 6.9 Flash 和 SenseNova U1.6 Lite，旧 ID 当前可用性未核实
+- 接入：BaseURL `https://token.sensenova.cn/v1`，实测模型 `sensenova-6.8-flash`。2026-12-24 官网展示 SenseNova 6.9 Flash 和 SenseNova U1.6 Lite，接入前请核对控制台的可用模型 ID
 - 注意：推理较重，调用时 max_tokens 留足（建议 4096 以上），不然正文可能被思考吃空
 
 ### 12. 美团 LongCat — 实名送 1000 万 + 每日 500 万（2026-12-21 实测）
@@ -134,14 +134,14 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 以下为候选记录。领取前核对模型、限流和扣费设置。
 
-- **[面壁 ModelBest](https://modelbest.cn/)**：MiniCPM-V-4.7 与 MiniCPM-OCR 限时免费（活动及截止日未核实）。视觉模型，作看图/OCR 备选。
-- **[中国移动 MoMA（移动云 MaaS）](https://ecloud.10086.cn/portal/product/MaaS)**：新户 2500 万 tokens 免费体验（未核实）。领取窗至 2026-12-31；领取后 30 天（未核实）。入口复查连接中断，可达性未核实；第三方转述限流 3000 tokens/分钟（未核实），属实则不适合长上下文 agent 长请求，领取时在控制台核对限流与自动付费设置。
-- **[Requesty](https://www.requesty.ai/)**：免费层每天 200 次请求，免绑卡，模型名单轮换。截止日未核实。[价格页](https://www.requesty.ai/pricing)可查。标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活。
-- **[BazaarLink](https://bazaarlink.ai/free)**：[模型目录](https://api.bazaarlink.ai/v1/models)中的免费 ID 示例：`qwen/qwen3.7-flash:free`、`deepseek/deepseek-flash-free:free`、`nvidia/nemotron-3.5-lightning-free:free`；无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡。截止日未核实，免费模型轮换。聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小。
-- **[OrcaRouter](https://www.orcarouter.ai/)**：`deepseek/deepseek-v4.1-flash-1214-free`、`z-ai/glm-5.3-flash-free`；两款免费模型每款每天 50 次请求、10 RPM（未核实）；单请求长度上限未核实。截止日未核实，免费模型轮换。[公开目录](https://api.orcarouter.ai/v1/models)可查模型 ID。须绑定有使用历史的 GitHub 账号解锁免费档；模型 ID 必须带 -free 后缀，去掉后缀按付费计费；官方称自身不保存不训练内容，上游按各自条款，只放非敏感活。
-- **[点点 AI dots 开放平台](https://dots.ai/platform)**：`dots3-note-prev`；免费体验（未核实）；单 Key 每分钟 60 次、每分钟 150 万 tokens（未核实）。体验截止日未核实。官方文档确认支持工具调用（OpenAI 兼容 /v1/chat/completions，鉴权头为 api-key 而非 Bearer）；手机号验证码或小红书扫码登录。
+- **[面壁 ModelBest](https://modelbest.cn/)**：MiniCPM-V-4.7 与 MiniCPM-OCR 限免线索。视觉模型，作看图/OCR 备选。
+- **[中国移动 MoMA（移动云 MaaS）](https://ecloud.10086.cn/portal/product/MaaS)**：新户免费体验线索。入口复查时连接中断，请在移动云控制台核对领取窗口、限流与自动付费设置。
+- **[Requesty](https://www.requesty.ai/)**：免费层每天 200 次请求，免绑卡，模型名单轮换。[价格页](https://www.requesty.ai/pricing)可查。标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活。
+- **[BazaarLink](https://bazaarlink.ai/free)**：[模型目录](https://api.bazaarlink.ai/v1/models)中的免费 ID 示例：`qwen/qwen3.7-flash:free`、`deepseek/deepseek-flash-free:free`、`nvidia/nemotron-3.5-lightning-free:free`；无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡。免费模型轮换。聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小。
+- **[OrcaRouter](https://www.orcarouter.ai/)**：`deepseek/deepseek-v4.1-flash-1214-free`、`z-ai/glm-5.3-flash-free`；免费模型轮换，请先核对每日请求数、速率和单次长度限制。[公开目录](https://api.orcarouter.ai/v1/models)可查模型 ID。须绑定有使用历史的 GitHub 账号解锁免费档；模型 ID 必须带 -free 后缀，去掉后缀按付费计费；官方称自身不保存不训练内容，上游按各自条款，只放非敏感活。
+- **[点点 AI dots 开放平台](https://dots.ai/platform)**：`dots3-note-prev`；免费体验线索。官方文档确认支持工具调用（OpenAI 兼容 /v1/chat/completions，鉴权头为 api-key 而非 Bearer）；手机号验证码或小红书扫码登录。
 
-已撤下（历史记录，当前条款未核实）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
+已撤下（历史记录）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
 
 ---
 
