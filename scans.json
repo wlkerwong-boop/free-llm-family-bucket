@@ -1,0 +1,972 @@
+{
+  "agnes": {
+    "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          "0.5rem;margin-bottom:0}.card-group{margin:1rem 0 1.5rem}.accordion-g",
+          "int-head name=\\\"twitter:card\\\" content=\\\"summary_large_image\\\">\\u003",
+          "ubscription-plans .plan-card h3{font-size:1.2rem;margin:0;padding:0}",
+          "ubscription-plans .plan-card-description{color:var(--plan-muted);fon",
+          "ubscription-plans .plan-card-featured{border-color:#262626;box-shado",
+          "ubscription-plans .plan-card-featured{border-color:#d4d4d4;box-shado",
+          "ubscription-plans .plan-card-heading{display:flex;align-items:center",
+          "ubscription-plans .plan-card{background:#101010}html.dark .subscript",
+          "ubscription-plans .plan-card{border:1px solid var(--plan-border);bor",
+          "ubscription-plans .plan-card{padding:1.1rem}.subscription-plans .pla"
+        ],
+        "扣费/续费": [
+          " 1px #d4d4d4}html.dark .subscription-plans .plan-summary span::before{color:",
+          "-layout:fixed;margin:0}.subscription-plans .plan-compact-table :is(th,td){mi",
+          ".25rem;margin:.55rem 0}.subscription-plans .plan-benefits li::marker{content",
+          "0!important;width:100%}.subscription-plans .plan-compact-table .table{min-wi",
+          "0px;white-space:nowrap}.subscription-plans .plan-card-description{color:var(",
+          "1.3;white-space:nowrap}.subscription-plans .plan-price strong{font-size:1.8r",
+          "1.4rem;background:#fff}.subscription-plans .plan-card-featured{border-color:",
+          "1.5rem;max-width:48rem}.subscription-plans .plan-eyebrow{font-size:.78rem;le",
+          "25252;font-size:.95rem}.subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "2;margin-right:0.35rem}.subscription-plans{--plan-border: #e6e6e6;--plan-mut",
+          "2rem;font-size:.875rem}.subscription-plans .plan-retention-banner span{color",
+          "373;outline-offset:3px}.subscription-plans .plan-hero{text-align:center;marg",
+          "5rem;font-size:1.05rem}.subscription-plans .plan-retention-banner{display:fl",
+          "717;margin-right:.4rem}.subscription-plans .plan-grid{display:grid;grid-temp",
+          ":.8rem;margin:0 0 2rem}.subscription-plans .plan-summary span::before{conten",
+          ";--plan-muted: #707070}.subscription-plans .plan-page-lead{color:var(--plan-",
+          ";letter-spacing:-.02em}.subscription-plans .plan-credit span{color:var(--pla",
+          ";letter-spacing:-.04em}.subscription-plans .plan-price>span{font-size:.8rem;",
+          ";margin:.4rem 0 1.4rem}.subscription-plans .plan-credit{display:flex;flex-di",
+          ";margin:.5rem 0 1.3rem}.subscription-plans .plan-price{margin:0;line-height:",
+          ";vertical-align:middle}.subscription-plans .plan-compact-table [data-table-w",
+          "\\\"]{background:#262626}.subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "adow:0 0 0 1px #262626}.subscription-plans .plan-card-heading{display:flex;a",
+          "an-card{padding:1.1rem}.subscription-plans .plan-price strong{font-size:1.5r",
+          "b-button\\\"]{color:#fff}.subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "columns:minmax(0, 1fr)}.subscription-plans .plan-retention-banner{flex-direc",
+          "d);line-height:inherit}.subscription-plans .plan-compact-table{width:100%;mi",
+          "dia (max-width: 600px){.subscription-plans .plan-compact-table :is(th,td){pa",
+          "dia (max-width: 600px){.subscription-plans .plan-grid{grid-template-columns:",
+          "eat(4, minmax(0, 1fr))}.subscription-plans .plan-card{padding:1.1rem}.subscr",
+          "em 0 0;font-size:.8rem}.subscription-plans .plan-benefits li{position:relati",
+          "erflow-wrap:break-word}.subscription-plans .plan-compact-table :is(th,td):fi",
+          "g:0;white-space:nowrap}.subscription-plans .plan-hero p{color:var(--plan-mut",
+          "i::marker{content:\\\"\\\"}.subscription-plans .plan-benefits li::before{content",
+          "ia (min-width: 1600px){.subscription-plans .plan-grid{grid-template-columns:",
+          "ldren:`你可以在仪表板的”Usage”或”Billing”中查看你的请求使用情况、限制和相关详情。`})}),_jsx(Accordio",
+          "letter-spacing:-.035em}.subscription-plans .plan-launch-badge{display:inline",
+          "m.agnes-ai.cn/subscribe/subscription?from=website\",\"label\":\"订阅\"}],\"primary\":",
+          "m.agnes-ai.cn/subscribe/subscription?from=website`,children:`Token Plan 订阅页面",
+          "ne-height:1.8;margin:0}.subscription-plans .plan-summary{display:flex;justif",
+          "olor:#171717}html.dark .subscription-plans .plan-retention-banner{background",
+          "olor:#a3a3a3}html.dark .subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "olor:var(--plan-muted)}.subscription-plans .plan-hero-title{font-size:clamp(",
+          "olor:var(--plan-muted)}.subscription-plans .plan-price-caption{color:var(--p",
+          "olor:var(--plan-muted)}.subscription-plans>.tabs>[role=\\\"tablist\\\"]{width:ma",
+          "onData\":false},{\"name\":\"billing-page-v2\",\"enabled\":true,\"variant\":{\"nam",
+          "ound:#101010}html.dark .subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "ound:#101010}html.dark .subscription-plans>.tabs>[role=\\\"tablist\\\"]{backgrou",
+          "ound:#171717}html.dark .subscription-plans .plan-card-featured{border-color:",
+          "ound:#e5e5e5}html.dark .subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "ow:0 1px 3px #0000000d}.subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "p:1rem;margin:1.5rem 0}.subscription-plans .plan-card{border:1px solid var(-",
+          "pace-between;gap:.5rem}.subscription-plans .plan-card h3{font-size:1.2rem;ma",
+          "rder);padding-top:1rem}.subscription-plans .plan-credit strong{font-size:1.4",
+          "rem;margin:0;padding:0}.subscription-plans .plan-badge{background:#262626;co",
+          "rgin-right:0;padding:0}.subscription-plans .plan-compact-table div[style*=\\\"",
+          "sition:background .15s}.subscription-plans>.tabs>[role=\\\"tablist\\\"]>[role=\\\"",
+          "t-align:left!important}.subscription-plans .plan-compact-table :is(th,td):no",
+          "ted: #a3a3a3}html.dark .subscription-plans .plan-card{background:#101010}htm",
+          "th:100%;max-width:100%}.subscription-plans .plan-compact-table table{table-l",
+          "tion:column}}html.dark .subscription-plans{--plan-border: #333;--plan-muted:",
+          "uted);font-size:.75rem}.subscription-plans .plan-benefits{list-style:none;pa",
+          "width:100%;min-width:0}.subscription-plans .plan-promo-rate{display:inline-b",
+          "的使用情况？ 你可以在仪表板的”Usage”或”Billing”中查看你的请求使用情况、限制和相关详情。 7. 为什么 API 响应很慢？ 响",
+          "频模型按输出分辨率、输出视频时长、输入视频时长及超额参考图片计费。 刊例价、当前优惠价和具体计费公式请以 中国站模型定价页 为准。T",
+          "频模型按输出分辨率、输出视频时长、输入视频时长及超额参考图片计费。`}),`\\n`]}),_jsxs(_components.p,{"
+        ],
+        "额度/限制": [
+          "免费用户受 RPM（每分钟请求数）限制，即每分钟的请求数量可能会受到限制",
+          "核心 AI 模型可以无限期免费使用"
+        ]
+      }
+    }
+  },
+  "aliyun-bailian": {
+    "https://help.aliyun.com/zh/model-studio/new-free-quota": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " 20 万 Token，qwen-max 的剩余免费额度为 70 万 Token。 不同模型（含同一模型的不同快照版本）的免费额度相互独立，不互通、",
+          " ，额度耗尽时服务自动停止。 规则说明 有效期 免费额度的有效期为 90 天，从开通阿里云百炼、模型发布或模型申请通过之日起计算（以较晚者为准）。额度到期或",
+          "什么在控制台不显示？ OAuth 认证提供独立的免费额度（每天 2000 次调用），与百炼控制台的 API Key 免费额度体系相互独立。 控制台的免费额度",
+          "划 相互独立，购买节省计划不会额外赠送免费额度。每个模型均有独立的免费额度（通常为 100 万 Token），不能跨模型合并或转移使用。 调用大模型响应慢/有延迟正常吗？ 正",
+          "快照版本）的免费额度相互独立，不互通、不共享。 每个模型均有独立的免费额度（通常为 100 万 Token），不能跨模型合并或转移使用。 带日期后缀的快照版本（如 qwen-",
+          "月 8 日 11 点 前已开通阿里云百炼的用户，免费额度有效期可能不足 90 天；在此之后开通的用户有效期为 90 天。详情参考 阿里云百炼新人免费额度有效期调",
+          "置 高额消费预警 ：当产品日账单超过预警阈值时，每天短信提醒一次（统计截止昨日 24 点）。 在 预警产品 下拉框中选择具体产品（如 百炼大模型部署 、 百炼大模型推理",
+          "账号共享免费额度。 例如：qwen-max 的总免费额度为 100 万 Token。主账号消耗了 10 万 Token，RAM 子账号消耗了 20 万",
+          "额度 区域不显示，可能由以下原因之一导致： 免费额度已到期或耗尽 ：免费额度的有效期为 90 天，从开通阿里云百炼、模型发布或模型申请通过之日起计算（以较晚者为准），到期或耗尽"
+        ],
+        "绑卡": [],
+        "扣费/续费": [
+          "Quota.FreeTierOnly ，不会继续扣费。 该功能默认关闭。如需在免费额度耗尽时自动停止服务以避免意外扣费，可在控制台自",
+          "n 将按控制台中的输入/输出价格计费，费用以按量后付费方式从阿里云账户扣除，可能导致账户欠费。 欠费限制按商品 Code 隔离。某个商",
+          "oding Plan 的套餐额度。两者均不会转为按量付费。如需使用免费额度，请改用通用 API Key（非专属 API Key）。 OA",
+          "。 免费额度用完后自动转为按量付费。如需避免意外扣费，可提前开启 免费额度用完即停 ，额度耗尽时服务自动停止。 规则说明 有效期 免",
+          "作为计费依据。 如何避免扣费？ 超出免费额度后会自动从账号余额扣费。可通过以下方式降低扣费风险： 删除已创建的 API-Key：进入阿里云百炼的",
+          "使用与剩余情况。 使用免费额度 实时调用大模型将自动扣除免费额度，请参考 开始使用阿里云百炼 。 免费额度用完即停 免费额度用完即停（",
+          "依次为：免费额度 > 资源包 > 节省计划 > 按量付费。 Token Plan/Coding Plan 专属 API Key 不消耗免",
+          "分钟级更新，仅供参考，不作为计费依据。 如何避免扣费？ 超出免费额度后会自动从账号余额扣费。可通过以下方式降低扣费风险： 删除已创建",
+          "后状态同步存在延迟，需等待约半小时后重试方可恢复按量付费调用。生产环境不建议开启此功能，以免额度耗尽导致服务不可用。 已下架的免费额度 ",
+          "手动领取或购买任何产品。免费额度用完后，如需继续按量付费使用， 充值 后即可继续调用。 开通后免费额度可能存在延迟，通常两小时内生效，若",
+          "法回退。建议开启 免费额度用完即停 功能防止意外扣费。 如何查看产生费用的模型？ 调用结束 几分钟后 ，在 账单详情 页面，选择账单",
+          "法继续调用，需要关闭 免费额度用完即停 方可继续按量付费。 若未开启 免费额度用完即停 ，正在进行的调用不会中断，超出额度的 Token",
+          "独创建新的 API Key。 实时调用时，系统将自动优先使用免费额度抵扣，无需手动设置。按消耗优先级依次为：免费额度 > 资源包 > 节省计划 > 按量",
+          "继续扣费。 该功能默认关闭。如需在免费额度耗尽时自动停止服务以避免意外扣费，可在控制台自行开启。 如何开启 方式一：在免费额度页面开启 为单个模型开启：",
+          "计费，可删除 API Key（参见本文“如何避免扣费”）或购买 节省计划 。 控制台显示的 未启用 或 不支持开启 状态，是“免费额",
+          "费额度后会自动从账号余额扣费。可通过以下方式降低扣费风险： 删除已创建的 API-Key：进入阿里云百炼的 API-Key（北京） ",
+          "，未完成实名认证不发放免费额度。 免费额度用完后自动转为按量付费。如需避免意外扣费，可提前开启 免费额度用完即停 ，额度耗尽时服务自动停止。 规"
+        ],
+        "额度/限制": [
+          "免费额度用完即停",
+          "免费额度的有效期为 90 天",
+          "通常为 100 万 Token"
+        ]
+      }
+    }
+  },
+  "amd-radeon": {
+    "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          "acters instead, and its card says so. Points measure usage against y",
+          "busy right now. Click a card to see the model’s description, its pri",
+          "or search by name. Each card shows whether the model is busy right n",
+          "tory . The Your API key card at the top shows the Base URL and your "
+        ],
+        "扣费/续费": [
+          "s / 1M tokens . A model billed by input characters, such as OmniVoice,"
+        ],
+        "额度/限制": [
+          "A daily usage cap, counted in points (pts), resets at 00:00 Beijing time (UTC+8)",
+          "Token Factory is free, but usage is capped: "
+        ]
+      }
+    },
+    "https://amd-aim.github.io/radeon-cloud-docs/api/rate-limits/": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          "ts & Usage . You aren’t charged money. Listing models doesn’t consume a"
+        ],
+        "额度/限制": [
+          "20, on a 60-second sliding window"
+        ]
+      }
+    }
+  },
+  "baidu-qianfan": {
+    "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          "户免费额度 更新时间 ： 2026-11-11 新用户免费额度 2025年10月24日0点起，访问千帆大模型平台，阅读并同意用户协议后，系统将自动开通千帆大模型平台并发放"
+        ],
+        "绑卡": [],
+        "扣费/续费": [
+          "型蒸馏 模型评估 续费和退款说明 退款申请说明 续费和自动续费 token计算说明 模型token计算说明 通过cfc发布token",
+          "型评估 续费和退款说明 退款申请说明 续费和自动续费 token计算说明 模型token计算说明 通过cfc发布token计算在线A",
+          "格详情 数据管理 模型精调 模型蒸馏 模型评估 续费和退款说明 退款申请说明 续费和自动续费 token计算说明 模型token计算"
+        ],
+        "额度/限制": [
+          "DeepSeek-R1 100万 3个月",
+          "DeepSeek-R1-250528 100万 3个月",
+          "DeepSeek-V3-250324 100万 3个月",
+          "DeepSeek-V3.1-250821 100万 3个月",
+          "DeepSeek-V3.1-Think-250821 100万 3个月",
+          "ERNIE-4.5-Turbo-128K 100万 3个月",
+          "ERNIE-4.5-Turbo-32K 100万 3个月",
+          "ERNIE-4.5-Turbo-VL 100万 3个月",
+          "ERNIE-X1-Turbo-32K 100万 3个月",
+          "Kimi-K2-Instruct 100万 3个月",
+          "Qwen3-235B-A22B-Instruct-2507 100万 3个月",
+          "Qwen3-30B-A3B-Instruct-2507 100万 3个月",
+          "Qwen3-Coder-30B-A3B-Instruct 100万 3个月",
+          "Qwen3-Coder-480B-A35B-Instruct 100万 3个月",
+          "bge-large-en 100万 3个月",
+          "bge-large-zh 100万 3个月",
+          "qianfan-sug-8k 100万 3个月",
+          "首次开通千帆大模型时，平台将自动发放指定模型的免费使用额度"
+        ]
+      }
+    }
+  },
+  "bazaarlink": {
+    "https://bazaarlink.ai/free": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          "ign in Free — No Credit Card Required Free LLM API Start with free m",
+          "r 60 seconds. No credit card, no waitlist. Choose a listed model Use",
+          "rt for Free — No Credit Card Only enabled free models are listed. Li"
+        ],
+        "扣费/续费": [
+          "e key, many models · No subscription required. Product Models Rankings AI Vi",
+          "se may continue only if paid fallback is enabled for the key and the account "
+        ],
+        "额度/限制": [
+          "Concurrent free requests per account: 2",
+          "No credit: 10 RPM and 60 weighted units/day",
+          "resets at 00:00 UTC"
+        ]
+      }
+    },
+    "https://bazaarlink.ai/en/docs": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          " (balance) page for the payment methods available to you; it lists the options ",
+          "harged at top-up. • The payment methods and fees available to you are shown on ",
+          "ied invoice (統一發票)? The payment methods that issue a Taiwan e-invoice are marke",
+          "or responses (API keys, card numbers, national IDs, and more) is aut",
+          "the Credits page → What payment methods are supported? Please check the Credits",
+          "voicing. Invoicing: the payment methods that issue a Taiwan e-invoice are marke"
+        ],
+        "扣费/续费": [
+          " 10 with a balance or a subscription, reset at UTC midnight). Beyond the all",
+          " 10% transaction fee is charged at top-up. • The payment methods and fe",
+          " Can view the overview, billing, API-key list, and reports, but cannot ",
+          " Error code Description Charged? 503 web_search_unavailable The web sea",
+          " cost number USD amount charged to the customer for this request durati",
+          " input tokens, no extra charge or processing step. Supported Formats P",
+          " no thinking tokens are billed. On other reasoning models, exclude onl",
+          " not incur a web search charge : The search itself fails (returns 503;",
+          " only for what you use, billed in USD with full invoicing support. 3. ",
+          " option shows the final charge, applicable fees or tax, and receipt or",
+          " procurement or monthly billing should contact sales (Net-30 negotiable",
+          " protection Reports and billing: review spend, model usage, team alloca",
+          " service, with the same billing and citation format. This tool is not f",
+          " successful queries are charged). The search succeeds but the model ult",
+          " successful queries are charged; all failures return 503 without a char",
+          " tokens. Some providers charge a higher rate for thinking mode — Qwen3",
+          " was exhausted; contact billing. insufficient_credits A prepaid user or",
+          " ⌄ See all 8 lines Note Billing is in USD with Taiwan e-invoices availa",
+          ".cost is the USD amount charged for the request. A response with 0 outp",
+          "BazaarLink provides USD billing with NTD-quoted pricing, unified invoic",
+          "DR key mode is stricter Billing and operations usage records: token cou",
+          "a event before the end. Billing Cost per request = model cost + web sea",
+          "aid auto routing unless paid fallback is disabled. How to Use Set the model t",
+          "an VAT on TWD channels. Billed in USD with TWD quotes and electronic u",
+          "app that needs per-user billing Multi-tenant SaaS — each end-user pays ",
+          "arge; search_queries is charged per query. Search-query priority is sea",
+          "atically served free of charge while within the free quota. Free usage",
+          "ation. When you are not charged No setting is required. This rule is en",
+          "by a platform model are billed at that model's catalog price. response",
+          "che hit tokens cost_ntd Charged amount in New Taiwan dollars duration_m",
+          "ck to the web search is billed like :online . Coverage: :social reads ",
+          "d for the app, usage is billed to their BazaarLink balance, and they c",
+          "e and incurs one search charge ; results are merged and duplicate URLs",
+          "e delivered content are billed; a request your own client cancels is b",
+          "e key, many models · No subscription required. Product Models Rankings AI Vi",
+          "e thinking text, and is billed for the thinking tokens actually used. ",
+          "easoning tokens and are billed separately. Note BazaarLink reports rea",
+          "ebit): each API call is billed by actual token usage at the provider's",
+          "ed invoices. Self-serve pay-as-you-go top-ups; enterprises may arrange monthl",
+          "ed models, budgets, and billing in one place. The organization owns the",
+          "ed out Machine-readable billing codes A 402 response can represent diff",
+          "ed. Try again later. No charge; the model is not called 402 insufficie",
+          "es return 503 without a charge. time_range day , week , month , year (",
+          "f the model's own token charge. A query that falls back to the web sea",
+          "gs and reflects them in billing. The `cached_tokens` field in the respo",
+          "h and incurs one search charge; search_queries is charged per query. S",
+          "hows them separately in billing. Reading Reasoning Tokens from Response",
+          "ice). Platform fees are charged at top-up (deposit): a 10% transaction ",
+          "illing uses the rate at billing (statement) time, while prepaid top-ups",
+          "imit_exceeded A monthly-billing organization's hard credit line was exh",
+          "ing Thinking tokens are billed as completion tokens. Some providers ch",
+          "ing the affected scope. Billing and budget controls 402 Use the stable ",
+          "instead of switching to paid routing -H \"X-Free-Fallback: false\" Organizatio",
+          "ire by itself. Usage is billed to the user's BazaarLink balance. If th",
+          "llowance, each query is billed from the Data API price table (see GET ",
+          "llowed models, budgets, billing, reports, settings, and emergency brake",
+          "locked requests are not billed — you are not charged for a rejected re",
+          "nal tax ID. For monthly billing or a quotation, contact enterprise sale",
+          "ncur an upstream add-on charge on the key used for the request: Bazaar",
+          "nt. Try again later. No charge 400 invalid_web_search_options Invalid ",
+          "o authorized — usage is billed to that user's balance, not yours. 1 2 ",
+          "ocked before search. No charge 429 web_search_rate_limited Web search ",
+          "om time to time. auto — paid routing table. The successful resolved model is",
+          "onse usage.cost and the billing record. Errors and limits HTTP status E",
+          "ory. Note Usage data is billed in USD. Individual request records are ",
+          "ot billed — you are not charged for a rejected request. Appealing a fal",
+          "ot repeat the search or charge. The following cases do not incur a web",
+          "r own client cancels is billed as described under stream cancellation.",
+          "rch cost. Web search is charged per search , at the platform's listed p",
+          "rch_prompt together. No charge Rate limits, model permissions, content",
+          "real-time rate; monthly billing uses the rate at billing (statement) ti",
+          "records. Failed-request billing protection If an upstream request fails",
+          "rols 402 Use the stable billing string codes listed above. Error envelo",
+          "sage records needed for billing and operations (such as model, token co",
+          "ses may arrange monthly billing (Net-30, negotiable). How it works Cons",
+          "ssful resolved model is billed at its published price. auto:free — fre",
+          "stamp are retained with billing records. Failed-request billing protect",
+          "straight to the model — billed as ordinary input tokens, no extra char",
+          "t applications Per-user billing: each user pays for their own usage fro",
+          "the request and you are charged that host's price; non-streaming respon",
+          "y absorb a cost already charged by the upstream provider instead of pas"
+        ],
+        "额度/限制": [
+          "Daily request budget 60 / day",
+          "Without balance, over-quota requests return 429"
+        ]
+      }
+    }
+  },
+  "chinamobile-moma": {
+    "https://saas.ecloud.10086.cn/ec/": {
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款",
+      "待核实片段": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          " 敏捷安全的Serverless容器服务，免运维按量付费 立即选购 高安全AI原生 长期记忆 云原生数据库 HaishanDB 高安全A"
+        ]
+      }
+    },
+    "https://ecloud.10086.cn/portal/product/MaaS": {
+      "status": "未核实/扫描失败",
+      "reason": "连接失败"
+    }
+  },
+  "dots": {
+    "https://dots.ai/platform/docs": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          "class= 免费体验 当前免费体验，暂不收费。恢复收费前将通过官网及 API 页面提前告知。 API 文档 API 概述 Dots A"
+        ],
+        "额度/限制": [
+          "rpm:60,tpm:15e5",
+          "当前免费体验，暂不收费。恢复收费前将通过官网及 API 页面提前告知"
+        ]
+      }
+    }
+  },
+  "inferaft": {
+    "https://inferaft.com/pricing": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " V4.1 Flash free, up to 5M tokens a day (input plus output, reset at 00:00 UTC)"
+        ],
+        "绑卡": [
+          " go Buy credits once by card and spend them on any text model. No su",
+          "0 packs, bought once by card. Like a plan, a credit request is charg",
+          "0. Pay $10, get $20. By card or crypto. Once per account, no subscri",
+          "DC or USDT instead of a card Per-model prices Filter models / All ma",
+          "ay, and can I cancel? + Card payment is handled by Paddle, our merch",
+          "ow. Without a plan or a card you can use DeepSeek V4.1 Flash free, u",
+          "ume rate Get a quote No card? Pay for a plan with USDC or USDT Reque",
+          "with Google sign-in. No card needed. Up to 2M tokens in any 5 hours."
+        ],
+        "扣费/续费": [
+          " Completed requests are charged their measured cost when it is lower. S",
+          " This shows the maximum charge; completed-request accounting can only ",
+          " a completed request is charged its measured cost, which is the same or",
+          " most a request is ever charged. The price above each is what typical c",
+          "an, a credit request is charged what it measurably cost to run and neve",
+          "cancelling stops future renewals and the current term keeps its allowanc",
+          "d the most a request is charged: a completed request is charged its mea",
+          "er 14 days and does not renew Pricing Every plan covers about 3.5x it",
+          "f record. Subscriptions renew every 30 days until you cancel; cancell",
+          "f record. Subscriptions renew monthly until canceled. You keep access",
+          "ft and read its maximum charge and remaining plan allowance on the rig",
+          "isted token price, at a pay-as-you-go rate 20% above the plan rate. On a typi",
+          "m on any text model. No subscription. $ 5 First top-up: +$5 bonus ≈ $29 of u",
+          "o. Once per account, no subscription. Top up Most popular Max: $50 for about",
+          "oose Ultra Choose Scale Pay as you go Buy credits once by card and spend them",
+          "our merchant of record. Subscriptions renew every 30 days until you cancel; c",
+          "our merchant of record. Subscriptions renew monthly until canceled. You keep ",
+          "ra Pay as you go $ 5 No subscription ≈ $15 of usage First top-up: +$5 bonus ",
+          "s Output tokens Maximum charge per request $0.012236 25,200 input · 80",
+          "sage $20 of credits, no subscription Buy credits $ 50 ≈ $146 of usage $50 of",
+          "sage $50 of credits, no subscription Buy credits Pay with USDC or USDT inste",
+          "speed lane Choose Ultra Pay as you go $ 5 No subscription ≈ $15 of usage Firs",
+          "t 1.5-2x faster output, charged up to the rates shown; a request usuall"
+        ],
+        "额度/限制": [
+          "up to 5M tokens a day (input plus output, reset at 00:00 UTC) and up to 2M in any 5 hours, until March 30, 2027"
+        ]
+      }
+    }
+  },
+  "intern-ai": {
+    "https://intern-ai.org.cn/": {
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款"
+    },
+    "https://discovery.intern-ai.org.cn/token-plan/": {
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款"
+    }
+  },
+  "meituan-longcat": {
+    "https://longcat.chat/platform/docs/zh/api-pay-as-you-go": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " Token资源包是一次性购买固定 Token 额度，购买后 30 天内有效，与按量付费余额独立计费、互不抵扣。 同时充值API按量付费和购买Toke"
+        ],
+        "绑卡": [
+          " 费用如何计算 计算示例 充值与余额 如何充值 支付方式 账单与扣费记录 退款规则 退款条件 申请退款 退款金额与路径说明 发票规则 实",
+          "值」，按页面提示完成支付。 支付方式 ​ 支持的支付方式因账号类型而异（企业账号指已完成企业认证的账号）： 个人账号 ：支付宝、微信支付",
+          "后可用，详见 「账号认证与权益」 。 当前支持的支付方式包括： 银行卡 Google Pay 支付完成后，充值金额会进入账户余额。 账单",
+          "账号认证与权益」 。 当前支持的支付方式包括： 银行卡 Google Pay 支付完成后，充值金额会进入账户余额。 账单与扣费记录 ​",
+          "金额。 点击「立即充值」，按页面提示完成支付。 支付方式 ​ 支持的支付方式因账号类型而异（企业账号指已完成企业认证的账号）： 个人账号"
+        ],
+        "扣费/续费": [
+          " / 500）不计费。 充值与余额 ​ API 按量付费采用余额预充值扣减。充值成功后，金额进入账户可用余额；调用 API 时，系统按实",
+          " API 按量付费 ​ LongCat API 按量付费按实际 Token 用量计费，无固定套餐门槛，无需保底承诺。 前置准备 ​ 开始",
+          " ​ 你可以在 「用量管理」 页面查看 API 扣费记录和月度账单。 退款规则 ​ 未消耗的充值余额，可以申请退款。 退款条件 ​ ",
+          " 时，API 调用恢复。 常见问题 ​ API 按量付费和 Token资源包有什么区别？ API按量付费先充值余额再按实际 Token ",
+          "API按量付费 | LongCat API Docs Docs 使用指南 快速开始 Token",
+          "LongCat API 开放平台支持对 API 按量付费的已消费金额申请电子发票，可开票金额 = 已消费金额 − 已开票金额。 发票类型",
+          "n，再消耗API按量付费余额。 调用失败的请求会扣费吗？ 不会。HTTP 401 / 403 / 429 / 500 等失败响应都不",
+          "s 使用指南 快速开始 Token资源包 API按量付费 常见问题 更新日志 API 文档 API 概述 视觉理解 对话接口 POST ",
+          "y 支付完成后，充值金额会进入账户余额。 账单与扣费记录 ​ 你可以在 「用量管理」 页面查看 API 扣费记录和月度账单。 退款规",
+          "。审核期间，本账号 API 调用将暂停，也无法继续充值。审核通过后，款项会按原支付路径退回，通常 1–3 个工作日到账。 计费可能存",
+          "佳实践 定价 快速开始 Token资源包 API按量付费 常见问题 更新日志 复制 LongCat API 按量付费 ​ LongCat",
+          "到账金额为准。 退款金额与路径说明 ​ API 按量付费的可退款金额为近 12 个月内充值金额减去已消耗金额，按充值订单逆序退款、原路退",
+          "定 Token 额度，购买后 30 天内有效，与按量付费余额独立计费、互不抵扣。 同时充值API按量付费和购买Token资源包的情况，模",
+          "按量付费余额独立计费、互不抵扣。 同时充值API按量付费和购买Token资源包的情况，模型调用将优先消耗Token资源包中的Token，",
+          "按量付费先充值余额再按实际 Token 消耗实时扣费，适合用量不固定、想精确控制成本的场景。 Token资源包是一次性购买固定 To",
+          "按量付费和 Token资源包有什么区别？ API按量付费先充值余额再按实际 Token 消耗实时扣费，适合用量不固定、想精确控制成本的场",
+          "消耗Token资源包中的Token，再消耗API按量付费余额。 调用失败的请求会扣费吗？ 不会。HTTP 401 / 403 / 429",
+          "见问题 更新日志 复制 LongCat API 按量付费 ​ LongCat API 按量付费按实际 Token 用量计费，无固定套餐门",
+          "计算示例 充值与余额 如何充值 支付方式 账单与扣费记录 退款规则 退款条件 申请退款 退款金额与路径说明 发票规则 实名认证 欠费",
+          "退款审核期间，账户 API 调用会暂停，也无法继续充值。 余额不足时会怎样？ 余额不足或余额小于等于 ¥0 时，新的 API 请求会",
+          "阅」 完成充值。 模型与价格 ​ 当前 API 按量付费支持模型 LongCat-2.5。 计费项 折扣价 / 百万 Tokens（限时"
+        ],
+        "额度/限制": [
+          "赠送额度优先于充值余额扣减"
+        ]
+      }
+    },
+    "https://longcat.chat/platform/private/zh/": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          " 3、当您进行账户充值时，应仔细确认自己的账号、支付方式及其他信息，若因为您自身操作不当、不了解或未充分了解充值计费方式等因素造成充错账",
+          "消耗金额以及已开具发票金额不予退回。因汇率波动，绑定外币卡用户的实际退款金额以到账金额为准。 4、您承诺并保证用于其消耗账户充值的资金来源"
+        ],
+        "扣费/续费": [
+          "我们有权停止服务。您应关注账号余额情况，及时充值续费，您应承担因您没有及时续费造成的任何责任和损失。我们有权根据业务情况对服务费用进",
+          "要求进行申请，对于符合退款要求的我们将会在扣除手续费用等必要成本后退回剩余全部未消费的充值金额。已消耗金额以及已开具发票金额不予退回",
+          "账号余额情况，及时充值续费，您应承担因您没有及时续费造成的任何责任和损失。我们有权根据业务情况对服务费用进行调整。 2、付费服务的充"
+        ],
+        "额度/限制": [
+          "余额不足时我们有权停止服务",
+          "免费服务：我们可能通过测试额度、代金券等形式免费向您提供部分服务，对应金额不可提现、转让、开具发票。对于该部分服务"
+        ]
+      }
+    },
+    "https://longcat.chat/platform/docs/zh/faq": {
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款",
+      "待核实片段": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          " 通常 1–3 个工作日内开具。 上一页 API按量付费 下一页 更新日志 本页目录 常规问题 账号认证与权益 企业账号与子账号 API",
+          "eituan.com 联系我们。 Q: API 按量付费阶梯折扣的规则是什么？ 月累计消费 折扣 ≥ ¥500 9 折 ≥ ¥2,000",
+          "s 使用指南 快速开始 Token资源包 API按量付费 常见问题 更新日志 API 文档 API 概述 视觉理解 对话接口 POST ",
+          "y ✓ ✓ 使用 Token 资源包和 API 按量付费余额 ✓ ✓ 享受企业折扣 ✓ ✓ 开具发票 ✓ — 查看企业账单 ✓ — Q:",
+          "享受以下权益： 解锁线上自助开具发票能力； 享受按量付费阶梯折扣，月消费越高折扣越大，最高 6 折。 Q: API 按量付费阶梯折扣的规",
+          "佳实践 定价 快速开始 Token资源包 API按量付费 常见问题 更新日志 复制 LongCat API开放平台常见问题解答 ​ 常规",
+          "可申请一次退款，申请后不可撤销。 对于 API 按量付费，退款规则如下： 对于未消耗、未开票、未处于开票中的线上充值余额可以申请退款。 ",
+          "完成企业认证即可享受两类专属权益： 按 API 按量付费月累计消费额提供阶梯式计费折扣，月消费越高折扣越大，最高6折。 面向大额月消费的",
+          "开票的消费订单，确认信息后提交。 Q: API 按量付费充值金额可以马上开票吗？ A: 不可以。只有实际消费后的金额可以开票。 Q: 发",
+          "才按实际 Token 用量计费。 Q: API 按量付费充值余额的有效期是？ A: 充入余额长期有效、不过期，会一直保留直到被消耗或退款",
+          "期，会一直保留直到被消耗或退款。 Q: API 按量付费余额不足时会怎样？ A: 余额不足或余额小于等于 ¥0 时，新的 API 请求会",
+          "消费越高折扣越大，最高 6 折。 Q: API 按量付费阶梯折扣的规则是什么？ 月累计消费 折扣 ≥ $75 9 折 ≥ $300 8 ",
+          "置累计消费，重新计算阶梯。 累计消费按 API 按量付费的实际消耗计算：充值后未使用的金额不计入，Token 资源包消费与活动赠送额度不",
+          "败的请求会扣 Token 资源包额度或 API 按量付费余额吗？ A: 不会。HTTP 401 / 403 / 429 / 500 等失",
+          "额可以退款？ A: Token资源包和 API 按量付费两种计费方式的退款规则分别如下： 对于 Token资源包，退款规则如下： 仅限购",
+          "，变更完成后开票主体将自动更新。 Q: API 按量付费充值金额可以马上开票吗？ A: 不可以。预充值但未消费的金额不计入可开票金额。只"
+        ]
+      }
+    }
+  },
+  "modelbest": {
+    "https://platform.modelbest.cn/": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          "国大陆手机号 完成登录 / 注册，开启开发之旅 新用户注册即送 100 积分，可免费体验千万级 Tokens 邀请码（可选） 请输入邀请码（绑定手机号后生效"
+        ],
+        "绑卡": [
+          " Stripe 安全托管处理，本平台不收集或存储银行卡信息。预付额度确认后即时到账，实际税费与收据以 Stripe 结账页为准。 当前",
+          " {{threshold}} 积分时，使用 {{card}} 自动支付 {{amount}}（到账 {{credits}} 积分），每月",
+          " 设为默认支付方式，现在可以开启自动续充。 默认支付方式已保存，现在可以配置并开启自动续充。 已取消绑定支付方式 未保存新的银行卡，原有",
+          "rderId}} 未支付成功，未产生扣款，请检查支付方式后重试。 关闭 重新查询 收据 凭证 收据 发票 PDF 积分流水 充值订单与发",
+          "ripe 同步您刚刚绑定的银行卡信息，请稍候。 支付方式已保存 已将 {{card}} 设为默认支付方式，现在可以开启自动续充。 默认支",
+          "{{last4}} · 有效期 {{exp}} 绑定银行卡 更换卡片 移除卡片 余额 ≤ {{threshold}} 积分时自动充值 {{amou",
+          "停，请检查卡片状态后重试 自动续充触发失败 发起绑卡会话失败，请稍后重试 自动续充配置已保存 保存自动续充配置失败 移除默认支付方式",
+          "分将充入当前帐户（{{account}}） 保存支付方式，供后续快捷充值与自动续充使用 卡片信息仅由 Stripe 安全托管，可随时在账",
+          "动续充配置已保存 保存自动续充配置失败 移除默认支付方式？ 移除后将同时关闭自动续充，且不会再从该卡片自动扣款；你随时可以重新绑定。 确",
+          "卡片自动扣款补充额度。 启用自动续充 启用前请先绑定一张有效银行卡。 余额触发阈值（积分） 当余额低于或等于该值时触发自动续充（允许设为 0） 单",
+          "存的支付方式… 正在向 Stripe 同步您刚刚绑定的银行卡信息，请稍候。 支付方式已保存 已将 {{card}} 设为默认支付方式，现在可",
+          "已自动暂停，请检查卡片后重试。 正在确认已保存的支付方式… 正在向 Stripe 同步您刚刚绑定的银行卡信息，请稍候。 支付方式已保存 ",
+          "并开启自动续充。 已取消绑定支付方式 未保存新的银行卡，原有设置保持不变。 同步支付方式失败 请稍后刷新页面查看绑定状态，或重新发起绑",
+          "扣款；你随时可以重新绑定。 确认移除 已移除默认支付方式并关闭自动续充 移除支付方式失败，请稍后重试 自动续充设置 当可用余额低于或等于",
+          "支付方式已保存 已将 {{card}} 设为默认支付方式，现在可以开启自动续充。 默认支付方式已保存，现在可以配置并开启自动续充。 已取",
+          "断。 已开启 未开启 已暂停 已达本月上限 默认支付方式 尚未绑定支付方式 {{brand}} •••• {{last4}} · 有效期",
+          "方式 未保存新的银行卡，原有设置保持不变。 同步支付方式失败 请稍后刷新页面查看绑定状态，或重新发起绑卡。 请求失败，请稍后重试 上传失",
+          "方式失败 请稍后刷新页面查看绑定状态，或重新发起绑卡。 请求失败，请稍后重试 上传失败，请稍后重试 下载失败，请稍后重试 资源加载失",
+          "方式已保存，现在可以配置并开启自动续充。 已取消绑定支付方式 未保存新的银行卡，原有设置保持不变。 同步支付方式失败 请稍后刷新页面查看",
+          "未开启 已暂停 已达本月上限 默认支付方式 尚未绑定支付方式 {{brand}} •••• {{last4}} · 有效期 {{exp}",
+          "确认移除 已移除默认支付方式并关闭自动续充 移除支付方式失败，请稍后重试 自动续充设置 当可用余额低于或等于触发阈值时，系统将通过 St",
+          "自动扣款。请手动完成一次充值或更换支持离线扣款的银行卡。 最近一次自动扣款被银行拒绝，请更换卡片或确认卡内余额后重新启用。 已绑定的支",
+          "至 {{time}} 实付金额 到账额度 状态 支付方式 用户主动取消 收银台超时未支付 异步扣款失败 发卡行拒付 需 3DS 验证未完",
+          "行拒绝，请更换卡片或确认卡内余额后重新启用。 已绑定的支付方式已被移除，请重新绑卡并保存配置。 当前税费计算需要完整的账单地址，请先在「账",
+          "计支付金额 {{amount}} + 税费 支持银行卡、Apple Pay、Google Pay 与 Link 安全支付 自入账起 {",
+          "银行卡信息，请稍候。 支付方式已保存 已将 {{card}} 设为默认支付方式，现在可以开启自动续充。 默认支付方式已保存，现在可以配置",
+          "额后重新启用。 已绑定的支付方式已被移除，请重新绑卡并保存配置。 当前税费计算需要完整的账单地址，请先在「账单与卡管理」补全账单地址"
+        ],
+        "扣费/续费": [
+          " {{credits}} 积分 当前无需触发自动续充（{{reason}}） 自动续充已暂停，请检查卡片状态后重试 自动续充触发失败",
+          " 支付方式 用户主动取消 收银台超时未支付 异步扣款失败 发卡行拒付 需 3DS 验证未完成 创建收银台失败 支付已取消 含税 {{",
+          "card}} 设为默认支付方式，现在可以开启自动续充。 默认支付方式已保存，现在可以配置并开启自动续充。 已取消绑定支付方式 未保存",
+          "limit}}（{{month}}） 立即检查并续充 检查中… 自动续充成功，已补充 {{credits}} 积分 当前无需触发自动",
+          "month}}） 立即检查并续充 检查中… 自动续充成功，已补充 {{credits}} 积分 当前无需触发自动续充（{{reaso",
+          "pe 使用已保存卡片自动扣款补充额度。 启用自动续充 启用前请先绑定一张有效银行卡。 余额触发阈值（积分） 当余额低于或等于该值时触",
+          "spent}} / {{limit}} 开启自动续充 配置 编辑规则 余额 ≤ {{threshold}} 积分时自动充值 {{am",
+          "unt}}） 保存支付方式，供后续快捷充值与自动续充使用 卡片信息仅由 Stripe 安全托管，可随时在账单门户或下方移除。 手动 ",
+          "{{currency}}） UTC 每月 1 日自动重置，须不低于单次充值金额 请输入非负有效金额（最多两位小数） 月度上限须不低于单次充值金额（最多两位",
+          "} 积分），每月最多 {{limit}}。 实际扣款金额可能含 Stripe 按账单地址计算的适用税费。 保存配置 保存中… 自动续",
+          "}） 自动续充已暂停，请检查卡片状态后重试 自动续充触发失败 发起绑卡会话失败，请稍后重试 自动续充配置已保存 保存自动续充配置失败",
+          "也可以稍后重新查询。 已取消本次支付 未产生任何扣款，您可随时重新发起充值。 支付未完成 订单 {{orderId}} 未支付成功，",
+          "于或等于该值时触发自动续充（允许设为 0） 单次自动充值金额（{{currency}}） 自然月自动扣款上限（{{currency}}）",
+          "付争议或风控冻结状态，自动续充已暂停。 连续多次自动扣款失败，为避免重复扣费已自动暂停，请检查卡片后重试。 正在确认已保存的支付方式… 正在向 Strip",
+          "充。 默认支付方式已保存，现在可以配置并开启自动续充。 已取消绑定支付方式 未保存新的银行卡，原有设置保持不变。 同步支付方式失败 ",
+          "全托管，可随时在账单门户或下方移除。 手动 自动续充 自动续充 余额低于阈值时自动扣款补充额度，防止线上 API 调用中断。 已开启",
+          "关闭自动续充 移除支付方式失败，请稍后重试 自动续充设置 当可用余额低于或等于触发阈值时，系统将通过 Stripe 使用已保存卡片自",
+          "则 余额 ≤ {{threshold}} 积分时自动充值 {{amount}}（+{{credits}} 积分） 开启后可在余额不足时按",
+          "前无需触发自动续充（{{reason}}） 自动续充已暂停，请检查卡片状态后重试 自动续充触发失败 发起绑卡会话失败，请稍后重试 自",
+          "单地址计算的适用税费。 保存配置 保存中… 自动续充已自动暂停 发卡行要求 3DS 强验证，无法离线自动扣款。请手动完成一次充值或更",
+          "址后重试。 账户处于支付争议或风控冻结状态，自动续充已暂停。 连续多次自动扣款失败，为避免重复扣费已自动暂停，请检查卡片后重试。 正",
+          "已自动暂停 发卡行要求 3DS 强验证，无法离线自动扣款。请手动完成一次充值或更换支持离线扣款的银行卡。 最近一次自动扣款被银行拒绝，请更换卡片或确认卡内余",
+          "式？ 移除后将同时关闭自动续充，且不会再从该卡片自动扣款；你随时可以重新绑定。 确认移除 已移除默认支付方式并关闭自动续充 移除支付方",
+          "成一次充值或更换支持离线扣款的银行卡。 最近一次自动扣款被银行拒绝，请更换卡片或确认卡内余额后重新启用。 已绑定的支付方式已被移除，请",
+          "新绑定。 确认移除 已移除默认支付方式并关闭自动续充 移除支付方式失败，请稍后重试 自动续充设置 当可用余额低于或等于触发阈值时，系",
+          "月度上限自动补充额度，避免调用中断。 本月已自动续充 {{spent}} / 上限 {{limit}}（{{month}}） 立即检",
+          "法离线自动扣款。请手动完成一次充值或更换支持离线扣款的银行卡。 最近一次自动扣款被银行拒绝，请更换卡片或确认卡内余额后重新启用。 已",
+          "片 余额 ≤ {{threshold}} 积分时自动充值 {{amount}} 本月 {{spent}} / {{limit}} 开启自",
+          "续充触发失败 发起绑卡会话失败，请稍后重试 自动续充配置已保存 保存自动续充配置失败 移除默认支付方式？ 移除后将同时关闭自动续充，",
+          "置失败 移除默认支付方式？ 移除后将同时关闭自动续充，且不会再从该卡片自动扣款；你随时可以重新绑定。 确认移除 已移除默认支付方式并",
+          "自动充值金额（{{currency}}） 自然月自动扣款上限（{{currency}}） UTC 每月 1 日自动重置，须不低于单次充",
+          "触发阈值（积分） 当余额低于或等于该值时触发自动续充（允许设为 0） 单次自动充值金额（{{currency}}） 自然月自动扣款上",
+          "订单 {{orderId}} 未支付成功，未产生扣款，请检查支付方式后重试。 关闭 重新查询 收据 凭证 收据 发票 PDF 积分流",
+          "话失败，请稍后重试 自动续充配置已保存 保存自动续充配置失败 移除默认支付方式？ 移除后将同时关闭自动续充，且不会再从该卡片自动扣款",
+          "阈值时，系统将通过 Stripe 使用已保存卡片自动扣款补充额度。 启用自动续充 启用前请先绑定一张有效银行卡。 余额触发阈值（积分）",
+          "，可随时在账单门户或下方移除。 手动 自动续充 自动续充 余额低于阈值时自动扣款补充额度，防止线上 API 调用中断。 已开启 未开启 已暂停 已达本月上限 "
+        ],
+        "额度/限制": [
+          "新用户注册即送 100 积分"
+        ]
+      }
+    }
+  },
+  "modelscope": {
+    "https://modelscope.cn/docs/magicube/intro.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " AIGC 专区训练的公开 LoRA 模型 | 每日最多激励 5 次 | | | AIGC 作品浏览量激励 | **20 魔粒/次**<br>`长期",
+          "| --- | --- | --- | | 基础额度 | 注册并登录 | **200 魔粒/日**<br>`短期` | 注册账号后，每日登录即可获取，当日有效 | 每日最",
+          "| 注册账号后，每日登录即可获取，当日有效 | 每日最多激励 1 次 | | 绑定增额 | 绑定阿里云账号 | **50 魔粒/日**<br>`短期",
+          "区发布作品（含返图/返视频）且 浏览量≥1 | 每日最多激励 10 次 | | | 发布 AIGC 模型 | **10 魔粒/次**<br>`短期` ",
+          "定阿里云账号后，每日登录即可使用，当日有效 | 每日最多激励 1 次 | | 社区活跃 - 社区互动 | 收藏/喜欢 | **2 魔粒/次**<br",
+          "户的发布进行点击收藏/喜欢后即可获取该激励 | 每日最多激励 10 次 | | 社区活跃 - 信息完善 | 验证邮箱 | **50 魔粒**<br>`",
+          "）：模型被用于推理次数≥10 且 喜欢≥5 | 每日最多激励 5 次 | | | 模型（非AIGC）影响力激励 | **50 魔粒/次**<br>`"
+        ],
+        "绑卡": [],
+        "扣费/续费": [
+          "放时刻开始统计。两种魔粒在消耗时等价，系统将**自动优先扣减最临近过期的魔粒**。 1. **失败任务扣减** * 因系统原因导致的推理或"
+        ],
+        "额度/限制": [
+          "基础额度 | 注册并登录 | **200 魔粒/日",
+          "绑定增额 | 绑定阿里云账号 | **50 魔粒/日"
+        ]
+      }
+    },
+    "https://modelscope.cn/docs/model-service/API-Inference/limits.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [],
+        "额度/限制": [
+          "魔粒扣减分为三档：轻量模型（0.5 魔粒/次），主流模型（1 魔粒/次），旗舰模型（2 魔粒/次"
+        ]
+      }
+    }
+  },
+  "orcarouter": {
+    "https://www.orcarouter.ai/offers": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          " \"card required\" on the card itself before you claim. Are there free",
+          " a named community. The card states the restriction up front, and el",
+          " open offer requires no payment method. A small number of partner offers ask f",
+          "ard. Do I need a credit card for free AI API credits? No. Creating a",
+          "artner offers ask for a card on file as an anti-abuse check — those ",
+          "ed offer says so on its card. Do I need a credit card for free AI AP",
+          "edit instantly, with no card required. Student and community offers ",
+          "es — are shown on every card. Free AI credit — questions How do I ge",
+          "ey takes 30 seconds. No card, no sales call. Claim an offer — Open o",
+          "gn window is open. Each card shows the exact terms — starter grant, ",
+          "k — those are labelled \"card required\" on the card itself before you",
+          "oin the waitlist on any card that offers one and we will email you w",
+          "re not eligible and the card offers a waitlist, join it and we will ",
+          "scope is printed on the card and enforced at claim time. Is there a "
+        ],
+        "扣费/续费": [],
+        "额度/限制": [
+          "Free AI models do not expire — they are $0 for as long as they are in the lineup"
+        ]
+      }
+    },
+    "https://docs.orcarouter.ai/routing/free-models.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          "models are served at no charge under a model id ending in `-free`. The",
+          "paid model they shadow, billed at nothing. Calling one never touches y",
+          "s lifetime spend, not a subscription, so a single top-up keeps you there. **"
+        ],
+        "额度/限制": [
+          "never touches your wallet",
+          "rolls at `00:00` UTC"
+        ]
+      }
+    },
+    "https://api.orcarouter.ai/api/free-package/public": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [],
+        "额度/限制": [
+          "rpm=10 rpd=50",
+          "deepseek/deepseek-v4.1-flash-1214-free rpm=10 rpd=50",
+          "z-ai/glm-5.3-flash-free rpm=10 rpd=50"
+        ]
+      }
+    }
+  },
+  "qiniu-conatus": {
+    "https://www.qiniu.com/ai/free-models/conatus-2026": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " + 充值 每日 10 亿 Token 已认证 每日 1 亿 Token 未认证 不可调用 充值指任意一笔大于 100 元且已到账的充值，多",
+          " 100 元且已到账的充值（多笔不累计）后提升至每日 10 亿 Token。每日 00:00 重置，当日未使用额度不结转。具体额度以活动配置和",
+          " 100 元且已到账的充值（多笔不累计）后提升至每日 10 亿 Token，具体额度以活动实际配置为准。 GET STARTED 三步接入，免",
+          "00 重置，未使用额度不结转。 已认证用户默认为每日 1 亿 Token；任意一笔大于 100 元且已到账的充值（多笔不累计）后提升至每日 ",
+          "—任意一笔大于 100 元且已到账的 充值 ，将每日上限提升至 10 亿 Token；多笔充值不累计。已达该上限或不提升额度的用户，须等待次日 00:0",
+          "。任意一笔大于 100 元且已到账的 充值 后，每日免费额度上限可提升至 10 亿 Token；多笔充值不累计。同一账号下所有 API Key 共享额度。 免费额",
+          "任意一笔 充值 大于 100 元（多笔不累计） 每日 10 亿 Token 以活动实际配置为准 额度按输入 Token + 输出 Token ",
+          "余额、资源包、订阅额度或积分，也不自动切换模型。每日 1 亿 Token 免费额度用户，可按充值规则——任意一笔大于 100 元且已到账的 ",
+          "同一账号下所有 API Key 共享；已认证用户每日 1 亿 Token，任意一笔大于 100 元且已到账的充值（多笔不累计）后提升至每日 ",
+          "名认证 0 Token 已认证 已完成实名认证 每日 1 亿 Token 以活动实际配置为准 已认证 + 充值 已实名认证，且任意一笔 充值",
+          "已登录、完成实名认证且未受风控限制的用户，可享受每日 1 亿 Token 免费额度。任意一笔大于 100 元且已到账的 充值 后，每日免费额",
+          "证且 充值 后最高 10 亿 已认证 + 充值 每日 10 亿 Token 已认证 每日 1 亿 Token 未认证 不可调用 充值指任意一笔",
+          "调用，仅支持活动免费额度，额度用完即停止调用。 每日免费额度上限 活动期间 10 亿 Token / 日 登录并完成实名认证后可参与，认证且 充值 后最高 10 亿",
+          "，任意一笔大于 100 元且已到账的 充值 后，每日免费额度上限提升至 10 亿 Token；多笔充值不累计，重复充值不叠加额度。注意：额度提升须通过符合条件的"
+        ],
+        "绑卡": [],
+        "扣费/续费": [
+          " API Key 本期仅支持免费额度 本期不提供按量付费。额度用尽后会直接拒绝请求，不调用上游模型，也不会扣除账户余额、资源包、订阅额度",
+          "23:59（北京时间）结束，届时停止调用服务，不自动转为付费模型或切换至其他模型。 如何查询当前调用资格和剩余免费额度？ + 登录七牛云控制",
+          "、订阅额度或积分。 额度内统一走免费额度 不支持超额按量计费 不自动购买资源包或开通订阅 不自动切换其他收费模型 活动时间与结束规则",
+          "与结束时间之间可调用。结束时间之后停止调用，不会自动转为付费模型，也不会自动迁移到其他模型。 开始 2026 年 10 月 24 日 00:",
+          "支持超额按量计费 不自动购买资源包或开通订阅 不自动切换其他收费模型 活动时间与结束规则 活动仅在开始时间与结束时间之间可调用。结束时间之后停止"
+        ],
+        "额度/限制": [
+          "12 月 31 日推出",
+          "每日 1 亿 Token 免费额度",
+          "额度用尽后调用将直接报错"
+        ]
+      }
+    }
+  },
+  "requesty": {
+    "https://www.requesty.ai/free-models": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          "er does not expire. The 200 requests per day are shared across all free models. Can ",
+          "nAI-compatible API. Get 200 free requests per day, with no credit card. Start free See al",
+          "s through one API, with 200 free requests per day and gateway features including fallback",
+          "s with the free LLM API 200 free requests per day Run free models at $0 per token, with n"
+        ],
+        "绑卡": [
+          " trial limit? No credit card is required, and the free tier does not",
+          "ics. Do I need a credit card or is there a trial limit? No credit ca",
+          "per day, with no credit card. Start free See all models Pricing → Ch",
+          "r token, with no credit card and no trial expiry. Free for coding ag"
+        ],
+        "扣费/续费": [
+          "hen you upgrade Move to pay as you go for access to paid models without chang",
+          "ng my integration? Yes. Pay as you go uses the same API key and base URL. To "
+        ],
+        "额度/限制": [
+          "200 free requests per day",
+          "200 requests per day"
+        ]
+      }
+    },
+    "https://www.requesty.ai/pricing": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          "cess to all free models 200 requests per day Routing, caching & fallbacks Spend trac",
+          "tarted? Start free with 200 requests a day, or pay as you go for 5% on model cost."
+        ],
+        "绑卡": [
+          "ata residency No credit card required Most popular Pay as you go 5% ",
+          "er annual billing? What payment methods do you accept? Is there a minimum commi"
+        ],
+        "扣费/续费": [
+          " 200 requests a day, or pay as you go for 5% on model cost. Get started free ",
+          "Pricing: Free Tier & Pay-As-You-Go LLM Gateway | Requesty Product Solution",
+          "d required Most popular Pay as you go 5% markup Only pay for what you use Get",
+          "de . Features Free PAYG Pay as you go Ent. Enterprise Models & Providers Free",
+          "ed? Do you offer annual billing? What payment methods do you accept? Is"
+        ],
+        "额度/限制": [
+          "200 requests per day"
+        ]
+      }
+    },
+    "https://docs.requesty.ai/features/free-models.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          "o balance and without a payment method. Only paid models require a positive ba"
+        ],
+        "扣费/续费": [],
+        "额度/限制": [
+          "New organizations | 200 | 20",
+          "return a rate limit error until the window resets"
+        ]
+      }
+    },
+    "https://docs.requesty.ai/features/billing.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [
+          " GBP, EUR, JPY, or CNY; cards in other currencies are charged in USD.",
+          " charge is made in your card's currency when it is one of USD, GBP, ",
+          "$100 to your balance. | Payment method | Currencies | | - | - | | Card | USD, ",
+          ", from $5 to $25,000, a payment method, and a currency. A 5% service fee is ad",
+          "esty charges your saved payment method for the top-up amount plus the 5% servi",
+          "ge. Auto top-up needs a card. The other payment methods cannot be ch",
+          "i/billing) and tops up. Card payments credit the balance as soon as ",
+          "n when a payment on the card succeeds or when you set auto top-up up",
+          "needs a card. The other payment methods cannot be charged automatically. ### Ch",
+          "ng-details). For a past card payment that has no invoice, open its r",
+          "only a reference to the payment method, never the card details. ## Credits do ",
+          "p-up-payment-fails) | | Card currency is not USD, GBP, EUR, JPY, or ",
+          "rency conversion costs. Cards are processed by Stripe. Requesty store",
+          "sty stops charging that card. Auto top-up starts again when a paymen",
+          "up again, with the same card or a new one. While auto top-up is stop",
+          "urrencies | | - | - | | Card | USD, GBP, EUR, JPY, CNY | | iDEAL | E",
+          "yment method, never the card details. ## Credits do not expire Credi"
+        ],
+        "扣费/续费": [
+          " ## Billing history The billing page lists every payment for the organi",
+          " 1. An admin opens the [Billing page](https://app.requesty.ai/billing) ",
+          " Console. > [!NOTE] > > Billing is **admin only**. See [RBAC](https://d",
+          " EUR, JPY, or CNY | The charge is made in USD | | Bank transfer amount",
+          " Turn on [auto top-up](#auto-top-up) so it does not happen again, and add a",
+          " auto top-up is on, the Billing page shows **Auto top-up active** under",
+          " is at [app.requesty.ai/billing](https://app.requesty.ai/billing). To r",
+          " on **Invoices** on the Billing page and each charge generates a Stripe",
+          " peak concurrency. Pair auto top-up with a [low-balance alert](https://docs",
+          " service fee, the total charged, the charge currency, and the status. I",
+          " the total charged, the charge currency, and the status. In-flight cha",
+          "## Topping up Open the [Billing page](https://app.requesty.ai/billing) ",
+          "* in [billing history](#billing-history) until the transfer arrives, wh",
+          "**Add**: the USD amount charged each time When your balance falls below",
+          ", to the person who set auto top-up up. After 3 failed charges in a row, Re",
+          "-up stops; see [When an auto top-up payment fails](#when-an-auto-top-up-pay",
+          "/settings/billing`. The Billing page is at [app.requesty.ai/billing](ht",
+          "and manage invoices and billing history Requesty bills from a prepaid U",
+          "and set: * **Company or billing name** * **Invoice email**: invoices an",
+          "another. ## Auto top-up Auto top-up keeps your balance above a floor you ch",
+          "ard or a new one. While auto top-up is stopped your balance keeps going dow",
+          "arges show **Paid**. ## Billing details Prepaid organizations manage th",
+          "ax ID, taken from your [billing details](#billing-details). For a past ",
+          "balance alerts) is only charged when the job completes; failed or expir",
+          "balance that triggers a charge * **Add**: the USD amount charged each ",
+          "ct **Remove** next to **Auto top-up active** and confirm. * **Change the am",
+          "e Billing page and each charge generates a Stripe invoice with your or",
+          "ests-fail-with-402) | | Auto top-up charge fails | You get an email with th",
+          "etails** section of the billing page. Choose **Add billing details** (o",
+          "ettled balance (used by auto top-up and low-balance alerts) is only charged",
+          "evel you care about. ## Billing history The billing page lists every pa",
+          "ge everything from the [Billing page](https://app.requesty.ai/billing) ",
+          "he Billing page shows **Auto top-up active** under your balance, with the c",
+          "he payment. The minimum auto top-up amount is \\$5. ### When an auto top-up ",
+          "hows as **Pending** in [billing history](#billing-history) until the tr",
+          "https://app.requesty.ai/billing) and choose **Add Credits**. Pick an am",
+          "https://app.requesty.ai/billing) and tops up. Card payments credit the ",
+          "https://app.requesty.ai/billing) in the Console. > [!NOTE] > > Billing ",
+          "https://app.requesty.ai/billing). To recover: 1. An admin opens the [Bi",
+          "in other currencies are charged in USD. Only one top-up runs at a time,",
+          "ling page. Choose **Add billing details** (or **Edit**) and set: * **Co",
+          "nt to your balance. The charge is made in your card's currency when it",
+          "nvoice, open its row in billing history and choose **View** or **Downlo",
+          "o recreate. 3. Turn on [auto top-up](#auto-top-up) so it does not happen ag",
+          "ops charging that card. Auto top-up starts again when a payment on the card",
+          "payment fails](#when-an-auto-top-up-payment-fails) | | Card currency is not",
+          "pp.requesty.ai/settings/billing or enable auto-top-up\" } } ``` The link",
+          "pp.requesty.ai/settings/billing`. The Billing page is at [app.requesty.",
+          "r tier's multiplier. An auto top-up threshold keeps that limit stable, so s",
+          "re creating another. ## Auto top-up Auto top-up keeps your balance above a ",
+          "remove auto top-up When auto top-up is on, the Billing page shows **Auto to",
+          "required: Your Requesty auto top-up failed* and the reason the bank gave, t",
+          "rly periods. ## What is charged to the balance * **Model usage**: the p",
+          "rt window do not double-charge. Auto top-up needs a card. The other pa",
+          "s and receipts in the **Billing details** section of the billing page. ",
+          "s**, switch on **Set up Auto Top-up** and set: * **When below**: the USD ba",
+          "s**, switch on **Set up Auto Top-up**, enter the new threshold and amount, ",
+          "ter 3 failures in a row auto top-up stops; see [When an auto top-up payment",
+          "th-402) | | Auto top-up charge fails | You get an email with the reaso",
+          "tings/billing or enable auto-top-up\" } } ``` The link inside the message ma",
+          "tures/error-codes.md. # Billing > Top up your balance, pay in your curr",
+          "ucceeds or when you set auto top-up up again, with the same card or a new o",
+          "unt is \\$5. ### When an auto top-up payment fails Each failed charge sends ",
+          "w do not double-charge. Auto top-up needs a card. The other payment methods",
+          "y bank transfer, set up auto top-up, and manage invoices and billing histor",
+          "y. ### Change or remove auto top-up When auto top-up is on, the Billing pag",
+          "yment fails Each failed charge sends an email with the subject *Action",
+          "yment methods cannot be charged automatically. ### Change or remove aut",
+          "your [billing details](#billing-details). For a past card payment that "
+        ],
+        "额度/限制": [
+          "Auto top-up needs a card"
+        ]
+      }
+    }
+  },
+  "scnet": {
+    "https://www.scnet.cn/home/subject/maas/index.html": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          "5.3-Flash·老用户专享」仅限老用户购买且每人限购1次 )。已有生效中的套餐，请先使用完毕后再购买新套餐。 · 优惠商品自生效之日起3",
+          ": ￥ 0.10 0.04 折 马上秒 >> 仅新用户可参与 GLM-5.4 1000万 Tokens量包 1024K 上下文 应用场景： 视频制作、游戏开发、3D建模",
+          ": ￥ 0.10 0.04 折 马上秒 >> 仅新用户可参与 MiniMax-M4 1000万 Tokens量包 1024K 上下文 应用场景： 长程编码与全栈工程构建、代码",
+          ": ￥ 0.10 0.06 折 马上秒 >> 仅新用户可参与 GLM-5.3-Flash 5000万 Tokens量包 1024K 上下文 应用场景： 原生视觉编程与3D/游戏构建",
+          "价: ￥ 0.10 0.1 折 马上秒 >> 仅新用户可参与 03 Token Plan 专区 多档套餐优惠，额度升级不加价 新模型持续追新中：DeepSee",
+          "即止。（ 新用户判定标准同上 ） · 特惠时间为每天10:00开启，商品自生效之日起30天内有效，请及时使用。 · 本活动中“每个用户”指同一自然人/实体，根据以下维度判",
+          "型 海量Token套餐 0.1元特惠 新客尝鲜 免费领1000万Tokens 新客首单 0.1元抢1亿Tokens Token Plan 重磅升"
+        ],
+        "绑卡": [
+          "别 支持个人证照场景，可快速识别身份证、户口本、银行卡、行驶证、出生证明等 ￥ 0.01 /次 ￥0.02/次 立即体验>> 文档格式",
+          "实名信息（身份证号码）、支付信息（同一支付账号、银行卡号）、设备信息（设备ID、IMEI、MAC地址、IP地址）。同一用户使用多个账号"
+        ],
+        "扣费/续费": [
+          "。 · * 赠送 token 优先使用，用完后将自动扣减现金余额；如不想产生扣费，请在赠送 token 用完前停止使用。 · 领取条件： 仅限活动期间新注册用",
+          "为按月订阅模式，用户在订阅期内可随时取消次月自动续费。订阅服务一经购买并生效，不支持中途退款。如因平台原因（服务持续不可用超过24小"
+        ],
+        "额度/限制": [
+          "2026年8月13日 00:00 – 2026年12月31日 23:59",
+          "免费领1000万Tokens",
+          "赠送 token 优先使用，用完后将自动扣减现金余额"
+        ]
+      }
+    }
+  },
+  "sensenova": {
+    "https://www.sensenova.cn/token-plan": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [],
+        "额度/限制": [
+          "Free · 公测 限时放量 ¥ 0 /月"
+        ]
+      }
+    }
+  },
+  "tencent-tokenhub": {
+    "https://cloud.tencent.com/product/tokenhub": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [
+          " 隐私政策：个人信息的收集和使用 。 立即开始，免费体验 注册腾讯云账号，领取100万免费tokens，零门槛体验全量模型能力 免费体验 联系销售",
+          "0.25 元/百万tokens 分类 模型 免费额度 文本生成 Hy4.1 flash 100 万 tokens Hy4 100 万 tokens GLM-5.4 100 万 t",
+          "ens 缓存命中 0.3 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 DeepSeek-V4.1-Flash-1214（原厂",
+          "ens 缓存命中 0.3 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 Hy3D 3.6 3D 生成 围绕「高模几何 + PB",
+          "ens 缓存命中 1.3 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 MiniMax-M4 文本生成 深度思考 多模态理解 ",
+          "ns 缓存命中 0.02 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 Hy Image3.5 图片生成 参考生成 腾讯混元新",
+          "ns 缓存命中 0.02 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 Hy4 文本生成 深度思考 多模态理解 Hy4 正式版",
+          "okens 缓存命中 2 元/百万tokens 新用户免费体验额度 100万 Tokens 立即体验 Kimi K3.1 Pro 深度思考 文本生成 视觉理",
+          "覆盖全量模型 快速查看大模型价格，帮助模型选型 免费领取 100万 tokens 随心体验大模型 新用户零门槛领取百万免费 tokens 了解混元"
+        ],
+        "绑卡": [],
+        "扣费/续费": [
+          "客户需求 灵活计费 提供免费试用资源、优惠套餐与后付费结算，覆盖产品体验、日常开发、深度商用各场景。 大模型 Token Plan 满",
+          "错误码等详细说明。 购买指南 支持预付费资源包、后付费日结两种根据您的实际需求灵活选择。 常见问题 大模型服务平台 TokenHub "
+        ],
+        "额度/限制": [
+          "新用户免费体验额度 100万 Tokens"
+        ]
+      }
+    }
+  },
+  "xfyun-spark-x26": {
+    "https://maas.xfyun.cn/": {
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款"
+    }
+  },
+  "zhipu-bigmodel": {
+    "https://docs.bigmodel.cn/cn/guide/start/pricing.md": {
+      "status": "待人工复核",
+      "evidence": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          " 服务。模型推理采用按量计费模式，根据实际使用量扣费，便于灵活控制业务成本。 * [旗舰模型](#旗舰模型) * [模型推理](#模",
+          "/tools/batch.md)。 ### 实际扣费金额以什么为准？ 实际费用根据接口返回的用量数据、调用时适用的按量计费单价以及账",
+          "5 | ## 知识库服务 知识库相关服务采用按量后付费模式，根据实际使用量计费。 ### 功能计费 | 功能名称 | 具体能力 | 支",
+          "md#request-interruption-billing)。 ## 最新模型 最新发布模型，覆盖文本与多模态任务。详细能力、接口参数及当"
+        ],
+        "额度/限制": [
+          "GLM-4.7-Flash | 200K | 免费 | 免费 | 限时免费 | 免费 |"
+        ]
+      }
+    }
+  }
+}

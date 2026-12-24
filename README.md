@@ -2,7 +2,7 @@
 
 AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，使用前仍须确认具体模型有剩余免费额度。**
 
-资料整理日期：2026-12-24。仓库记录了 14 家实测和 6 家候选，最近一次接入实测为 2026-12-22。实测表示当时的账号和模型表现，额度按记录当时的规则或控制台展示；未列明的限流、截止日及模型当前可用性以官方页和控制台为准。金山云星流赠额及防扣费设置未核实。
+资料整理日期：2026-12-24。仓库记录了 14 家实测、3 家官网条款转正（未实测）和 3 家未核实，最近一次接入实测为 2026-12-22。实测表示当时的账号和模型表现，额度按记录当时的规则或控制台展示；未列明的限流、截止日及模型当前可用性以官方页和控制台为准。金山云星流赠额及防扣费设置未核实。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -79,7 +79,7 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 ### 8. 百度千帆 — 首次开通送 100 万（2026-12-19 实测）
 
-- 额度：首次开通自动发免费额度，实测可用模型 `ernie-light-dt-1.0` 送 100 万 tokens，实测账号有效期到 2027-03-19，其他账号以控制台为准
+- 额度：首次开通自动发免费额度，实测可用模型 `ernie-light-dt-1.0` 送 100 万 tokens，实测账号有效期到 2027-03-19，其他账号以控制台为准。[官方新用户清单](https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg)未列该实测 ID，当前新户可领性未核实
 - 门槛：百度智能云账号开通千帆后在[控制台](https://console.bce.baidu.com/qianfan/overview)建 API Key
 - 接入：BaseURL `https://qianfan.baidubce.com/v2`，模型 `ernie-light-dt-1.0`。`ernie-5.5-flash-preview` 工具调用实测未通过，已排除
 - ⚠️ 注意：千帆没有「用完即停」开关——后付费保持关闭、盯着用量别超，超了可能扣费
@@ -98,7 +98,7 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 额度：免费流控每月输入 9000 万 + 输出 9000 万 tokens（按月重置），每分钟 30 次请求、30 万 tokens
 - 入口：https://intern-ai.org.cn/ ，注册后在控制台建 Key
 - 接入：BaseURL `https://chat.intern-ai.org.cn/api/v1`，模型 `intern-s2`
-- 注意：思考默认开、回复偏慢，适合后台批处理；工具调用 7/8（补日期后 8/8），写作未通过。原入口 2027-01-26 起停用，须在此前迁到[书生·端砚](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0)重新取 Key
+- 注意：思考默认开、回复偏慢，适合后台批处理；工具调用 7/8（补日期后 8/8），写作未通过。原入口 2027-01-26 起停用，须在此前迁到[书生·端砚](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0)重新取 Key。[端砚公告](https://discovery.intern-ai.org.cn/token-plan/)称 2026 年 12 月起停止发放每月免费基础包，迁移后免费额度未核实，确认前停用
 
 ### 11. 商汤 SenseNova — 公测免费积分池（2026-12-21 实测）
 
@@ -130,16 +130,21 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 实测：2026-12-22 探针 8/8、小任务 2/2、费用 $0，已入维护者 Hermes 快链第 4 位观察
 - ⚠️ 绝不订阅套餐（自动续费）、绝不充值；数据训练/留存条款未核清，只放非敏感的活；免费档 2 并发、忙时排队
 
-### 排队候选（6 家，均未实测）
+### 官网条款转正（3 家，2026-12-24 核查，均未接入实测）
 
-以下为候选记录。领取前核对模型、限流和扣费设置。
+以下仅适用**零余额、不绑卡、不充值、不开订阅和自动充值、关闭付费回退**的免费路径。不要直接加入默认换线链。每次使用前核对免费模型 ID、剩余额度和扣费开关；无法确认就停用。聚合平台只放非敏感内容。
 
-- **[面壁 ModelBest](https://modelbest.cn/)**：MiniCPM-V-4.7 与 MiniCPM-OCR 限免线索。视觉模型，作看图/OCR 备选。
-- **[中国移动 MoMA（移动云 MaaS）](https://ecloud.10086.cn/portal/product/MaaS)**：新户免费体验线索。入口复查时连接中断，请在移动云控制台核对领取窗口、限流与自动付费设置。
-- **[Requesty](https://www.requesty.ai/)**：免费层每天 200 次请求，免绑卡，模型名单轮换。[价格页](https://www.requesty.ai/pricing)可查。标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活。
-- **[BazaarLink](https://bazaarlink.ai/free)**：[模型目录](https://api.bazaarlink.ai/v1/models)中的免费 ID 示例：`qwen/qwen3.7-flash:free`、`deepseek/deepseek-flash-free:free`、`nvidia/nemotron-3.5-lightning-free:free`；无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡。免费模型轮换。聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小。
-- **[OrcaRouter](https://www.orcarouter.ai/)**：`deepseek/deepseek-v4.1-flash-1214-free`、`z-ai/glm-5.3-flash-free`；免费模型轮换，请先核对每日请求数、速率和单次长度限制。[公开目录](https://api.orcarouter.ai/v1/models)可查模型 ID。须绑定有使用历史的 GitHub 账号解锁免费档；模型 ID 必须带 -free 后缀，去掉后缀按付费计费；官方称自身不保存不训练内容，上游按各自条款，只放非敏感活。
-- **[点点 AI dots 开放平台](https://dots.ai/platform)**：`dots3-note-prev`；免费体验线索。官方文档确认支持工具调用（OpenAI 兼容 /v1/chat/completions，鉴权头为 api-key 而非 Bearer）；手机号验证码或小红书扫码登录。
+| 平台 | 免费额度与领取 | 超限和限制 |
+| --- | --- | --- |
+| [Requesty](https://www.requesty.ai/free-models) | 注册免费账号建 Key，新组织每日 200 次、20 RPM，所有免费模型共享，每日重置时刻未核实。免费层不过期，模型轮换 | [免费直连超限报错](https://docs.requesty.ai/features/free-models.md)，没有只走免费的全局锁。仅选目录免费 ID，避开 Training Permitted，按 Key 关闭日志，禁用混合付费策略和[自动充值](https://docs.requesty.ai/features/billing.md) |
+| [BazaarLink](https://bazaarlink.ai/free) | 注册取免费 Key，免费模型共享每日 60 加权单位，长输入耗更多，UTC 00:00 重置，10 RPM、并发 2，另有 IP 限制，截止日未核实 | 零余额超限返回 429。**有余额且回退开启会转付费**，在 Key 设置关闭并发送 `X-Free-Fallback: false`。按[文档](https://bazaarlink.ai/en/docs)核对当日目录，`:free` 只是别名，优先开 ZDR 零留存 Key |
+| [OrcaRouter](https://www.orcarouter.ai/offers) | 注册后工作区所有者绑定有历史的 GitHub，最低账号年龄未核实。[零充值档](https://api.orcarouter.ai/api/free-package/public)每日 50 次、10 RPM，固定窗口，UTC 00:00 重置 | 仅用[目录零价且带 -free 的模型](https://docs.orcarouter.ai/routing/free-models.md)，在名单内有效，去掉后缀即计费。超速 429，单次提示长度上限未公开，超长 400。跳过需卡的合作优惠，上游按各自条款 |
+
+### 未核实（3 家，暂不接入）
+
+- [面壁 ModelBest](https://platform.modelbest.cn/) 登录文案称新用户注册送 100 积分，另有绑卡和自动续充配置。MiniCPM-V-4.7 与 MiniCPM-OCR 限免、周期、有效期、限速及扣费条件未核实。
+- [中国移动 MoMA](https://saas.ecloud.10086.cn/ec/) 的模型专区与 AI Store 免费体验专区分列，原 MaaS 入口多次连接中断，新户免费体验、领取、限速、有效期和扣费条件均未核实。
+- [点点 AI](https://dots.ai/platform/docs) 公布 `dots3-note-prev` 当前免费，恢复收费前提前告知，每 Key 默认 60 RPM、150 万 TPM。手机号验证码或小红书扫码登录，支持工具调用，鉴权头 `api-key`。总量、重置、有效期、绑卡和自动扣费未核实。
 
 已撤下（历史记录）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
 
@@ -199,6 +204,24 @@ model: auto:peak        # 或 auto:interactive
 - API Key 只存自己电脑，不发给任何人
 - 免费政策厂商可调整，额度数字以官方页为准
 - 免费层数据条款各家不同，敏感内容别送免费层
+
+## 每日免费额度核查
+
+[工作流](.github/workflows/quota.yml)合入默认分支后每天 UTC 01:17（北京时间 09:17）运行，也可在 Actions → 每日免费额度核查 → Run workflow 选择默认分支。上线前确认 Settings → Actions → General 允许 GitHub Actions 创建 PR，且允许工作流使用已固定版本的两个 Action。任务只申请写入仓库分支和 PR 的权限，使用内置 GitHub 令牌。
+
+在仓库根目录使用 Python 3.10+ 标准库运行：
+
+```bash
+python3 -B -m unittest discover -s tests -v
+python3 -B scan.py --dry-run
+python3 -B scan.py --summary /tmp/quota-report.md
+```
+
+第二条只打印差异，第三条写入本地[扫描台账](scans.json)和摘要。扫描按 [providers.json](providers.json) 的 verified、approved、candidate 选择厂商，仅匿名 GET [固定官方来源](sources.py)的公开页面、文档、静态文案和 OrcaRouter 免费档元数据，不登录、不执行网页脚本、不使用厂商密钥、不调用推理。新增厂商时同步补来源、匹配规则和离线样本。
+
+- **看告警**：摘要和 PR 显示额度、绑卡、扣费/续费片段的增删以及失效页面。只比较规则命中的原文，关键词也会命中否定句或付费档。页面未公开、动态加载、改版、网络错误等会标「未核实/扫描失败」，保留上次成功证据。即使无新变化也要查看摘要中的持续失败项；扫描无法确认账号实际余额或未命中的条款。
+- **审核合并**：有变化时创建或更新 `automation/quota-ledger` 到默认分支的 PR，只提交扫描台账，内容相同不建空 PR。逐页打开原文核对各档、日期、模型及超限行为，按红线处理，证据不足标未核实。确认观察记录后人工合并。人工结论、实测日期与默认链由维护者单独审核更新；自动化不会转正、改接入配置或合并 PR。不要在机器人分支手改，下一次扫描会刷新它。
+- **停用**：Actions → 每日免费额度核查 → 右上角菜单 → Disable workflow；有运行中的任务时另行取消。已有审核 PR 可手动关闭。
 
 ## 进阶资源
 
