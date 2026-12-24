@@ -195,11 +195,14 @@ def report(previous, result):
                 continue
             lines = [f"### {key} · {new['status']}", url]
             if "reason" in new:
-                lines.append("**页面失效或解析异常，保留历史证据** " + new["reason"])
+                lines.append("**页面失效或解析异常** " + new["reason"])
+                if "evidence" in new:
+                    lines.append("已保留上次成功证据。")
             for field in ("evidence", "待核实片段"):
-                for label, values in new.get(field, {}).items():
-                    before = set(old.get(field, {}).get(label, []))
-                    after = set(values)
+                old_terms, new_terms = old.get(field, {}), new.get(field, {})
+                for label in sorted(old_terms.keys() | new_terms.keys()):
+                    before = set(old_terms.get(label, []))
+                    after = set(new_terms.get(label, []))
                     if before == after:
                         continue
                     lines.append(f"**{label}**" + ("（未核实）" if field != "evidence" else ""))

@@ -172,3 +172,10 @@ class ScanTests(unittest.TestCase):
         )
         self.assertEqual(pricing(markup + SAMPLE), pricing(SAMPLE))
         self.assertEqual(pricing("<noscript>" + SAMPLE + "</noscript>"), pricing(SAMPLE))
+
+    def test_summary_includes_removed_unverified_excerpt(self):
+        first_failure = pricing("绑卡后自动扣费")
+        next_failure = pricing("Loading", first_failure)
+        summary = scan.report(ledger(first_failure), ledger(next_failure))
+        self.assertIn("移除", summary)
+        self.assertIn("绑卡后自动扣费", summary)
