@@ -49,19 +49,35 @@ def fetch(url):
 class VisibleText(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.hidden = False
+        self.hidden_tag = None
+        self.hidden_depth = 0
         self.parts = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style"):
-            self.hidden = True
+        # Ignore inactive configuration and CSS; keep public noscript fallbacks.
+        attributes = dict(attrs)
+        if self.hidden_tag == tag:
+            self.hidden_depth += 1
+        if self.hidden_tag is not None:
+            return
+        if tag in ("area", "base", "br", "col", "embed", "hr", "img", "input", "link",
+                   "meta", "param", "source", "track", "wbr"):
+            return
+        if tag in ("script", "style", "template", "svg") or "hidden" in attributes:
+            self.hidden_tag = tag
+            self.hidden_depth = 1
+        elif re.search(r"(?:^|;)\s*display\s*:\s*none\b", attributes.get("style") or "", re.I):
+            self.hidden_tag = tag
+            self.hidden_depth = 1
 
     def handle_endtag(self, tag):
-        if tag in ("script", "style"):
-            self.hidden = False
+        if self.hidden_tag == tag:
+            self.hidden_depth -= 1
+            if self.hidden_depth == 0:
+                self.hidden_tag = None
 
     def handle_data(self, data):
-        if not self.hidden:
+        if self.hidden_tag is None:
             self.parts.append(data)
 
 

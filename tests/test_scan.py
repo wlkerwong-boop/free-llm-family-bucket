@@ -162,3 +162,13 @@ class ScanTests(unittest.TestCase):
         new = scan.observe("qiniu-conatus", url, old, lambda _: page.replace("23:59", "16:00"))
         self.assertIn("结束 2026 年 12 月 31 日 16:00", new["evidence"]["额度/限制"])
         self.assertNotEqual(old, new)
+
+    def test_hidden_configuration_excluded_from_evidence(self):
+        markup = (
+            '<div hidden><div>card required</div>automatic billing</div>'
+            '<div style="display: none">New subscription</div>'
+            '<template>payment method required</template>'
+            '<svg><text>Auto top-up</text></svg><input hidden>'
+        )
+        self.assertEqual(pricing(markup + SAMPLE), pricing(SAMPLE))
+        self.assertEqual(pricing("<noscript>" + SAMPLE + "</noscript>"), pricing(SAMPLE))
