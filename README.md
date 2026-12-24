@@ -1,8 +1,8 @@
 # 薅羊毛之免费 tokens
 
-AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，日常使用不用付费。**
+AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库教你把各厂商免费送的 tokens 领到自己账号里，再装一个自动换线小软件，把「钥匙」填进你自己的 AI 助手——**Hermes、WorkBuddy，或者其他能接大模型的 agent 都行**——助手干活就先烧免费的油，一家限流自动换下一家。**按本文把防扣费设置开好（不绑卡、不开按量付费、百炼开「用完即停」、千帆确认后付费未开通）之后，使用前仍须确认具体模型有剩余免费额度。**
 
-数据核实日期：2026-12-23（额度为厂商公开规则，可能调整，以官方页为准）。本清单由「免费 tokens 猎手」每日扫描维护：新免费额度出现会自动加进来，过期的会撤下；当前实测 14 家，下面的家数会随更新变化。2026-12-22 更新：书生 Intern、商汤 SenseNova、美团 LongCat、国家超算 SCNet 四家已实测接入（商汤须先申请邀请码、SCNet 注册窗到 12-31）；Inferaft 已实测接入（2026-12-22 探针 8/8、小任务 2/2、费用 $0，已入维护者 Hermes 快链第 4 位观察；数据条款未核清、只放非敏感的活）；金山云星流「每模型送 100 万」仍核实中（防扣费设置未核清前先不列领取步骤）。
+资料整理日期：2026-12-24。仓库记录了 14 家实测和 6 家候选，最近一次接入实测为 2026-12-22。实测表示当时的账号和模型表现，额度按记录当时的规则或控制台展示；未列明的限流、截止日及模型当前可用性以官方页和控制台为准。金山云星流赠额及防扣费设置未核实。
 
 机器可读版数据在 [`providers.json`](providers.json)（每家的额度、入口、接入地址、实测日期），做清单/工具的朋友可以直接引用。本仓库以 MIT 许可证开源（见 [LICENSE](LICENSE)），欢迎提 Issue 补充新额度、纠正过期信息。
 
@@ -24,48 +24,48 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 ## 第一步：逐个注册领额度
 
-每家流程都一样：注册 → 实名（身份证/人脸，自己操作）→ 建一个 API Key → 把 Key 存好（只存自己电脑，不要发给任何人）。
+常见流程（实名要求以各平台为准）：注册 → 实名（身份证/人脸，自己操作）→ 建一个 API Key → 把 Key 存好（只存自己电脑，不要发给任何人）。
 
 ### 1. 七牛云 Conatus — 每日 1 亿 Token
 
-- 额度：实名后每日 1 亿 Token 免费（每日 0 点重置），活动至 **2026-12-31**；新用户另有 300 万全模型包（3 个月）+ 实名奖励 200 万（1 年）
+- 额度：实名未充值每日 1 亿 Token 免费（输入输出合计，同账号共享，每日 0 点重置），活动至 **2026-12-31**
 - 入口：https://www.qiniu.com/ai/free-models/conatus-2026
 - 接入：BaseURL `https://api.qnaigc.com/v1`，模型 `qiniu/conatus-free`
-- 注意：限流较重，适合后台任务；资源包用完会自动转按量扣费，只调 `conatus-free` 不扣包，余额为 0 时别超包使用
-- 顺带消息：七牛模型广场另有 Nemotron 3 Ultra 免费版（实名可调、100 万上下文，额度以控制台为准）。维护者 2026-12-20 至 12-21 两天实测：调用一直返回上游不可用（502），一次都没调通，所以暂时不写进接入说明；等它调通、测过工具调用再补
+- 注意：限流较重，适合后台任务；`qiniu/conatus-free` 只消耗活动额度，用完报错；其他模型可能产生按量费用
+- 顺带消息：七牛模型广场另有 Nemotron 3 Ultra 免费版。维护者 2026-12-20 至 12-21 两天实测：调用一直返回上游不可用（502），一次都没调通，所以暂时不写进接入说明；等它调通、测过工具调用再补
 
 ### 2. 腾讯云 TokenHub — 34 个模型各 100 万
 
-- 额度：34 个模型各 100 万 Token，有效期 1 年，**2026-12-31 前**开通领取
+- 额度：34 个模型各 100 万 Token，主账号每模型限领一次，领取截止 **2026-12-31**；已领有效期以控制台为准
 - 入口：https://console.cloud.tencent.com/tokenhub
 - 接入：BaseURL `https://tokenhub.tencentmaas.com/v1`（国内站），模型 `deepseek-v4.1-flash`、`glm-5.3-flash` 等
 - 红线：不要开通后付费/按量计费
 
-### 3. Agnes AI — 免费且最干净
+### 3. Agnes AI — 免费速率动态调整
 
-- 额度：`agnes-3.0-flash` 免费（厂商称核心模型无限期免费，免费速率动态调整），实测 0 限流
+- 额度：`agnes-3.0-flash` 免费（厂商称核心模型无限期免费，免费速率动态调整），2026-12-18 实测未遇限流
 - 入口：https://platform.agnes-ai.cn
 - 接入：BaseURL `https://api.agnes-ai.cn/v1`，模型 `agnes-3.0-flash`
 - 需要实名
 
-### 4. 智谱 BigModel — 永久免费
+### 4. 智谱 BigModel — Flash 免费模型
 
-- 额度：`glm-4.7-flash` 永久免费（200K 上下文），并发 1、限流重，适合后台批处理
+- 额度：`glm-4.7-flash` 免费（2026-12-18 实测确认，输入输出均 0 元，并发 1，限流重）
 - 入口：https://open.bigmodel.cn
 - 接入：BaseURL `https://open.bigmodel.cn/api/paas/v4`，模型 `glm-4.7-flash`
 
 ### 5. AMD Radeon Token Factory — 每日免费额度（点数制）
 
-- 额度：每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档列出的账户级限流是每分钟 20 次（60 秒滑动窗口，另有每 Key 30 次/分钟的平台准入限制，实际以更严的账户级为准）；完善资料得 100 积分，用 1 分兑换解锁建 Key
+- 额度：每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档列出的账户级限流是每分钟 20 次（60 秒滑动窗口，另有每 Key 30 次/分钟的平台准入限制，实际以更严的账户级为准）
 - 入口：https://developer.amd.com.cn/radeon/tokenfactory
 - 接入：BaseURL `https://developer.amd.com.cn/radeon/api/v1`，模型 `DeepSeek-V4-Flash`
 
 ### 6. 魔搭 ModelScope — 每日 250 魔粒（2026-12-19 实测账号就绪）
 
-- 额度：每日登录送 200 魔粒，绑定阿里云账号再 +50，当日有效、不用清零；主流模型 1 魔粒/次，约等于每天 250 次调用
+- 额度：每日登录送 200 魔粒，绑定阿里云账号再 +50，当日有效，逾期清零；标准档 1 魔粒/次，约等于每天 250 次调用
 - 门槛：魔搭账号须绑定一个已实名的阿里云账号，邮箱须验证
 - 入口：https://modelscope.cn ，令牌在 https://modelscope.cn/my/settings/token 建（选细粒度令牌，只给调用推理 API 的权限）
-- 接入：BaseURL `https://api-inference.modelscope.cn/v1`，令牌当 API Key 用
+- 接入：BaseURL `https://api-inference.modelscope.cn/v1`，模型 `Qwen/Qwen3.8-27B`，令牌当 API Key 用
 - 小提醒：魔粒靠每日登录发放，可以让你的 AI 助手每天自动登录领一次
 
 ### 7. 阿里云百炼 — 新人 60 多个模型各 100 万（2026-12-19 实测）
@@ -75,13 +75,13 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 入口：https://bailian.console.aliyun.com ，开通后到 API Key 页建 `sk-` 开头的 Key
 - 接入：BaseURL `https://dashscope.aliyuncs.com/compatible-mode/v1`，模型填控制台免费额度页带蓝色额度条的（如 `kimi-k3.1-pro`、`qwen4-max`）
 - ⚠️ 重要：开通后立刻打开「免费额度用完即停」开关（默认关）——不开的话，免费额度用完会自动转按量扣费
-- ⚠️ 模型 ID 坑：`deepseek-v4.1-flash-1017`、`deepseek-v4-pro`、`kimi-k3` 等模型的免费额度已于 2026-11-15 下架，新用户一分额度都没有，照抄旧教程填它会直接按量扣费。填模型 ID 前，先在控制台免费额度页确认该模型有额度条
+- ⚠️ 模型 ID 坑：`deepseek-v4.1-flash-1017`、`deepseek-v4-pro`、`kimi-k3` 等模型的免费额度已于 2026-11-15 下架，调用可能产生费用。填模型 ID 前，先在控制台免费额度页确认该模型有额度条
 
 ### 8. 百度千帆 — 首次开通送 100 万（2026-12-19 实测）
 
-- 额度：首次开通自动发免费额度，实测可用模型 `ernie-light-dt-1.0` 送 100 万 tokens，有效期到 2027-03-19（以控制台为准）
-- 门槛：百度智能云账号开通千帆后在控制台建 API Key
-- 接入：BaseURL `https://qianfan.baidubce.com/v2`，模型 `ernie-light-dt-1.0`
+- 额度：首次开通自动发免费额度，实测可用模型 `ernie-light-dt-1.0` 送 100 万 tokens，实测账号有效期到 2027-03-19，其他账号以控制台为准
+- 门槛：百度智能云账号开通千帆后在[控制台](https://console.bce.baidu.com/qianfan/overview)建 API Key
+- 接入：BaseURL `https://qianfan.baidubce.com/v2`，模型 `ernie-light-dt-1.0`。`ernie-5.5-flash-preview` 工具调用实测未通过，已排除
 - ⚠️ 注意：千帆没有「用完即停」开关——后付费保持关闭、盯着用量别超，超了可能扣费
 
 ### 9. 科大讯飞星火 Spark-X2.6 — 新用户送 10 亿（2026-12-19 实测）
@@ -90,22 +90,22 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 - 门槛：讯飞星辰 MaaS 账号须实名；领取时先建 API Key 绑定额度
 - 入口：https://maas.xfyun.cn/ ，模型广场找 Spark-X2.6 点「立即领取」
 - 接入：BaseURL `https://maas-api.cn-huabei-1.xf-yun.com/v2`，模型 `spark-x2.6`
-- 实测：工具调用 8/8、零限流，中文写作干净；推理型偏慢（一篇改写约 20 秒），适合写作与日常、不适合抢速度的活
+- 实测：工具调用 8/8、本轮未遇限流，中文写作干净；推理型偏慢（一篇改写约 20 秒），适合写作与日常、不适合抢速度的活
 - 放心项：领取须知写明额度用完或到期后服务自动停用，不会自动转按量扣费（后付费不开就不会扣）
 
 ### 10. 书生 Intern AI — 每月入/出各 9000 万（2026-12-21 实测）
 
-- 额度：免费流控每月输入 9000 万 + 输出 9000 万 tokens（按月重置），每分钟 30 次请求
+- 额度：免费流控每月输入 9000 万 + 输出 9000 万 tokens（按月重置），每分钟 30 次请求、30 万 tokens
 - 入口：https://intern-ai.org.cn/ ，注册后在控制台建 Key
 - 接入：BaseURL `https://chat.intern-ai.org.cn/api/v1`，模型 `intern-s2`
-- 注意：思考默认开、回复偏慢，适合后台批处理；写作类活实测不稳。原入口 2027-01-26 起停用、迁「书生·端砚」，到时须重新取 Key
+- 注意：思考默认开、回复偏慢，适合后台批处理；工具调用 7/8（补日期后 8/8），写作未通过。原入口 2027-01-26 起停用，须在此前迁到[书生·端砚](https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0)重新取 Key
 
 ### 11. 商汤 SenseNova — 公测免费积分池（2026-12-21 实测）
 
 - 额度：Free 公测版 ¥0/月，通用积分池每 5 小时 12 万、每周 120 万积分（控制台实测，公测结束时间未公布）
 - 门槛：新账号须注册邀请码——先填官方内测申请问卷，收到邀请码邮件后再注册建 Key（我们 2026-12-21 申请当天收到）
 - 入口：https://www.sensenova.cn/token-plan
-- 接入：BaseURL `https://token.sensenova.cn/v1`，模型 `sensenova-6.8-flash`
+- 接入：BaseURL `https://token.sensenova.cn/v1`，实测模型 `sensenova-6.8-flash`。2026-12-24 官网展示 SenseNova 6.9 Flash 和 SenseNova U1.6 Lite，接入前请核对控制台的可用模型 ID
 - 注意：推理较重，调用时 max_tokens 留足（建议 4096 以上），不然正文可能被思考吃空
 
 ### 12. 美团 LongCat — 实名送 1000 万 + 每日 500 万（2026-12-21 实测）
@@ -117,24 +117,31 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 
 ### 13. 国家超算互联网 SCNet — 新客送 1000 万（2026-12-21 实测）
 
-- 额度：新客注册送 1000 万 tokens（GLM-5.3-Flash，30 天有效），**2026-12-31 前**注册
+- 额度：新客注册送 1000 万 tokens（实测 GLM-5.3-Flash，实际模型以到账为准，到账后 30 天有效），注册截止 **2026-12-31**
 - 入口：https://www.scnet.cn/home/subject/maas/index.html
 - 接入：BaseURL `https://api.scnet.cn/api/llm/v1`，模型 `GLM-5.3-Flash`
 - ⚠️ 重要：官方明示赠额用完后自动扣现金余额——绝不充值、盯着用量、用完前停用。另有新客 0.1 元首单包（6 款模型每账号限购一次、30 天有效），愿不愿意花这 0.1 元自己定，买了同样守「用完前停用」；首单包须用它专属的 Key 调用，别和免费包的 Key 混用
 
 ### 14. Inferaft — 每日免费 500 万（2026-12-22 实测）
 
-- 额度：DeepSeek V4.1 Flash 每天免费 500 万 tokens（入+出合计，北京时间 08:00 重置），无套餐无绑卡，至 2027-03-30
+- 额度：DeepSeek V4.1 Flash 每天免费 500 万 tokens（入+出合计，00:00 UTC 即北京时间 08:00 重置），[官方价格页](https://inferaft.com/pricing)另列任意 5 小时最多 200 万 tokens，无需套餐或绑卡，至 2027-03-30
 - 入口：https://inferaft.com/ ，Google 登录注册
 - 接入：BaseURL `https://inferaft.com/v1`，模型 `deepseek-v4.1-flash`
 - 实测：2026-12-22 探针 8/8、小任务 2/2、费用 $0，已入维护者 Hermes 快链第 4 位观察
 - ⚠️ 绝不订阅套餐（自动续费）、绝不充值；数据训练/留存条款未核清，只放非敏感的活；免费档 2 并发、忙时排队
 
-### 排队候选（还没实测，想试自己领）
+### 排队候选（6 家，均未实测）
 
-以下为 2026-12-19 至 12-22 核实的免费额度，我们还没逐家实测工具调用，领之前看清每条的提醒：
+以下为候选记录。领取前核对模型、限流和扣费设置。
 
-不推荐（核实后撤下）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
+- **[面壁 ModelBest](https://modelbest.cn/)**：MiniCPM-V-4.7 与 MiniCPM-OCR 限免线索。视觉模型，作看图/OCR 备选。
+- **[中国移动 MoMA（移动云 MaaS）](https://ecloud.10086.cn/portal/product/MaaS)**：新户免费体验线索。入口复查时连接中断，请在移动云控制台核对领取窗口、限流与自动付费设置。
+- **[Requesty](https://www.requesty.ai/)**：免费层每天 200 次请求，免绑卡，模型名单轮换。[价格页](https://www.requesty.ai/pricing)可查。标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活。
+- **[BazaarLink](https://bazaarlink.ai/free)**：[模型目录](https://api.bazaarlink.ai/v1/models)中的免费 ID 示例：`qwen/qwen3.7-flash:free`、`deepseek/deepseek-flash-free:free`、`nvidia/nemotron-3.5-lightning-free:free`；无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡。免费模型轮换。聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小。
+- **[OrcaRouter](https://www.orcarouter.ai/)**：`deepseek/deepseek-v4.1-flash-1214-free`、`z-ai/glm-5.3-flash-free`；免费模型轮换，请先核对每日请求数、速率和单次长度限制。[公开目录](https://api.orcarouter.ai/v1/models)可查模型 ID。须绑定有使用历史的 GitHub 账号解锁免费档；模型 ID 必须带 -free 后缀，去掉后缀按付费计费；官方称自身不保存不训练内容，上游按各自条款，只放非敏感活。
+- **[点点 AI dots 开放平台](https://dots.ai/platform)**：`dots3-note-prev`；免费体验线索。官方文档确认支持工具调用（OpenAI 兼容 /v1/chat/completions，鉴权头为 api-key 而非 Bearer）；手机号验证码或小红书扫码登录。
+
+已撤下（历史记录）：Nebius Token Factory 必须绑卡才行；NVIDIA NIM 免费条款写明内容用于改进模型且仅限测试评估；ScaleDown 免费的是分类/抽取/摘要等专用小模型，不是能聊天的通用模型；Inferbase 免费托管只试用 10 天，之后要先买 $10 才续；Vercel AI Gateway 的 $5/月免费额度须绑卡验证；Hackrouter 官方明示大陆不可用；JetBrains Junie Lite 与 Cline 的免费模型都只能在自家编程工具里用、不开放 API 调用，接不进 agent；IteraCompute 免费活动已结束；Openference 免费模型须先充至少 $1 余额；阿里云百炼国际站开通疑须绑支付方式且与国内百炼重复。
 
 ---
 
@@ -159,9 +166,9 @@ docker run -d --name freellmapi --restart unless-stopped \
 - **高峰链 auto:peak**（后台批处理，先烧快到期的）：七牛 → 魔搭 → AMD → Agnes → 智谱 → TokenHub → 讯飞
 - **交互链 auto:interactive**（日常对话，稳字当头）：魔搭 → Agnes → TokenHub → 讯飞
 
-上面默认链只放「额度用完自动停、不会扣费」的家。**百炼和千帆先别放进默认链**，确认防扣费设置后再作为进阶可选加到链尾：
+使用默认链前，逐家确认免费额度和用尽后的计费方式。**百炼和千帆先别放进默认链**，确认防扣费设置后再作为进阶可选加到链尾：
 
-- **百炼**：先在控制台把「免费额度用完即停」批量开启（默认关），并确认你填的模型 ID 在免费额度页有额度条（1017 等已下架模型新用户无额度），再加进链
+- **百炼**：先在控制台把「免费额度用完即停」批量开启（默认关），并确认你填的模型 ID 在免费额度页有额度条（`deepseek-v4.1-flash-1017` 等模型的新用户免费额度已下架），再加进链
 - **千帆**：没有「用完即停」开关，先确认「按量后付费」未开通、余额为 0，并盯着用量（用到八成报警、九成五停用），再加进链
 
 （顺序是参考：把快到期的排前面先烧掉、把稳定的排前面保体验，按你领到的家数增减即可。）

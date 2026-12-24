@@ -1,5 +1,5 @@
 {
-  "description": "各厂商免费大模型额度清单（机器可读版）。由免费 tokens 猎手每日扫描维护：新额度加入、过期撤下。额度为厂商公开规则，可能调整，以官方页为准。",
+  "description": "免费大模型额度清单。verified_at 为仓库实测日期，updated_at 为资料整理日期。额度按记录当时的规则或控制台展示，未列明的限流、截止日及模型当前可用性以官方页和控制台为准。",
   "homepage": "https://github.com/wlkerwong-boop/free-llm-family-bucket",
   "license": "MIT",
   "name": "薅羊毛之免费tokens — 免费大模型额度数据",
@@ -7,21 +7,21 @@
     {
       "base_url": "https://api.qnaigc.com/v1",
       "deadline": "2026-12-31",
-      "free_quota": "实名后每日 1 亿 Token（每日 0 点重置）；新用户另有 300 万全模型包",
+      "free_quota": "实名未充值每日 1 亿 Token（输入输出合计，同账号共享，每日 0 点重置）",
       "id": "qiniu-conatus",
       "models": [
         "qiniu/conatus-free"
       ],
       "name": "七牛云 Conatus",
-      "notes": "限流较重，适合后台可重试任务；只调 conatus-free 不扣资源包。另：模型广场有 Nemotron 3 Ultra 免费版（实名可调，额度以控制台为准；维护者 2026-12-20 至 12-21 实测调用一直 502 上游不可用、未调通，暂不接入）",
+      "notes": "限流较重；qiniu/conatus-free 只消耗活动额度，用完报错。其他模型可能产生按量费用。Nemotron 3 Ultra 免费版 2026-12-20 至 12-21 实测一直返回 502，暂不接入",
       "signup_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "status": "verified",
       "verified_at": "2026-12-18"
     },
     {
       "base_url": "https://tokenhub.tencentmaas.com/v1",
-      "deadline": "领取截止 2026-12-31；已领额度有效期以控制台为准",
-      "free_quota": "34 个模型各 100 万 Tokens（主账号每模型领一次）",
+      "deadline": "领取截止 2026-12-31；已领有效期以控制台为准",
+      "free_quota": "34 个模型各 100 万 Tokens（主账号每模型限领一次）",
       "id": "tencent-tokenhub",
       "models": [
         "deepseek-v4.1-flash",
@@ -42,7 +42,7 @@
         "agnes-3.0-flash"
       ],
       "name": "Agnes AI",
-      "notes": "常驻免费底座，适合常规单线与长上下文",
+      "notes": "2026-12-18 实测未遇限流",
       "signup_url": "https://platform.agnes-ai.cn",
       "status": "verified",
       "verified_at": "2026-12-18"
@@ -50,13 +50,13 @@
     {
       "base_url": "https://open.bigmodel.cn/api/paas/v4",
       "deadline": null,
-      "free_quota": "Flash 系列免费（官方标 0 元）；新用户另赠 2000 万 tokens",
+      "free_quota": "glm-4.7-flash 免费（2026-12-18 实测确认，输入输出均 0 元）",
       "id": "zhipu-bigmodel",
       "models": [
         "glm-4.7-flash"
       ],
       "name": "智谱 BigModel",
-      "notes": "免费池并发低、晚高峰易限流，适合单线后台任务",
+      "notes": "并发 1，限流重，适合单线后台任务",
       "signup_url": "https://open.bigmodel.cn",
       "status": "verified",
       "verified_at": "2026-12-18"
@@ -70,7 +70,7 @@
         "DeepSeek-V4-Flash"
       ],
       "name": "AMD Radeon Token Factory",
-      "notes": "每日免费额度按点数（pts）发放、以控制台显示为准，北京时间零点重置；官方文档账户级限流每分钟20次（60秒滑动窗口）、每Key 30次/分钟，实际以更严者为准；适合当天烧完的日更与批处理活",
+      "notes": "账户每分钟 20 次（60 秒滑动窗口），每 Key 每分钟 30 次，取更严者",
       "signup_url": "https://developer.amd.com.cn/radeon/tokenfactory",
       "status": "verified",
       "verified_at": "2026-12-18"
@@ -84,14 +84,14 @@
         "Qwen/Qwen3.8-27B"
       ],
       "name": "魔搭 ModelScope",
-      "notes": "需绑定已实名阿里云账号；令牌选细粒度、只给推理 API 权限",
+      "notes": "需验证邮箱并绑定已实名阿里云账号；魔粒当日有效，令牌选细粒度、只给推理 API 权限",
       "signup_url": "https://modelscope.cn",
       "status": "verified",
       "verified_at": "2026-12-19"
     },
     {
       "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-      "deadline": "按模型各算（开通后约 90 天起）",
+      "deadline": "从开通日起约 90 天，按模型分别计算",
       "free_quota": "开通自动发 60 多个模型各 100 万免费 tokens（以控制台实际为准）",
       "id": "aliyun-bailian",
       "models": [
@@ -99,14 +99,14 @@
         "qwen4-max"
       ],
       "name": "阿里云百炼",
-      "notes": "务必开启「免费额度用完即停」，否则额度用完自动转按量扣费；模型ID以控制台免费额度页蓝色额度条为准，deepseek-v4.1-flash-1017等已下架模型新用户无免费额度、照抄直接按量扣费；确认防扣费设置后再加入自动切换链；仅北京地域生效",
+      "notes": "仅北京地域生效；开启「免费额度用完即停」后再加入自动切换链，逐个核对额度条。deepseek-v4.1-flash-1017、deepseek-v4-pro、kimi-k3 的新用户免费额度已于 2026-11-15 下架，调用可能产生费用",
       "signup_url": "https://bailian.console.aliyun.com",
       "status": "verified",
       "verified_at": "2026-12-19"
     },
     {
       "base_url": "https://qianfan.baidubce.com/v2",
-      "deadline": "2027-03-19",
+      "deadline": "实测账号至 2027-03-19，其他账号以控制台为准",
       "free_quota": "首次开通自动发免费额度；ernie-light-dt-1.0 送 100 万 tokens（以控制台为准）",
       "id": "baidu-qianfan",
       "models": [
@@ -114,7 +114,7 @@
       ],
       "name": "百度千帆",
       "notes": "无「用完即停」开关，后付费保持关闭、盯用量；确认后付费未开通后再加入自动切换链；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
-      "signup_url": null,
+      "signup_url": "https://console.bce.baidu.com/qianfan/overview",
       "status": "verified",
       "verified_at": "2026-12-19"
     },
@@ -127,7 +127,7 @@
         "spark-x2.6"
       ],
       "name": "科大讯飞星火 X2.6（星辰 MaaS）",
-      "notes": "2026-12-19实测入池：新用户送10亿tokens、领取后31天有效，工具调用8/8、零限流，推理型偏慢；额度用完或到期服务自动停用，不会自动转按量扣费",
+      "notes": "2026-12-19实测入池：新用户送10亿tokens、领取后31天有效，工具调用8/8、本轮未遇限流，推理型偏慢；额度用完或到期服务自动停用，不会自动转按量扣费",
       "signup_url": "https://maas.xfyun.cn/",
       "status": "verified",
       "verified_at": "2026-12-19"
@@ -157,15 +157,15 @@
         "sensenova-6.8-flash"
       ],
       "name": "商汤 SenseNova Token Plan",
-      "notes": "新账号须邀请码（先填官方内测申请问卷）；推理重，max_tokens 建议 4096 以上",
+      "notes": "新账号须邀请码（先填官方内测申请问卷）；推理重，max_tokens 建议 4096 以上；2026-12-24 官网展示 SenseNova 6.9 Flash 和 SenseNova U1.6 Lite，接入前请核对控制台的可用模型 ID",
       "signup_url": "https://www.sensenova.cn/token-plan",
       "status": "verified",
       "verified_at": "2026-12-21"
     },
     {
       "base_url": "https://api.longcat.chat/openai/v1",
-      "deadline": "赠送包领取后 30 天；每日额度次日重置",
-      "free_quota": "实名赠 1000 万 tokens（30 天）；2.6-Flash-Preview 每日 500 万免费额度",
+      "deadline": "赠送包领取后 30 天；每日额度北京时间 0 点重置",
+      "free_quota": "实名赠 1000 万 tokens（30 天）；LongCat-2.6-Flash-Preview 每日 500 万免费额度",
       "id": "meituan-longcat",
       "models": [
         "LongCat-2.6-Flash-Preview"
@@ -178,8 +178,8 @@
     },
     {
       "base_url": null,
-      "deadline": "限免（未公布截止）",
-      "free_quota": "MiniCPM-V-4.7 与 MiniCPM-OCR 两款视觉模型限时免费",
+      "deadline": null,
+      "free_quota": "MiniCPM-V-4.7 与 MiniCPM-OCR 限免线索",
       "id": "modelbest",
       "models": [
         "MiniCPM-V-4.7",
@@ -194,33 +194,33 @@
     {
       "base_url": "https://api.scnet.cn/api/llm/v1",
       "deadline": "注册截止 2026-12-31",
-      "free_quota": "新客送 1000 万 tokens（30 天有效）",
+      "free_quota": "新客送 1000 万 tokens（到账后 30 天有效，实际模型以到账为准）",
       "id": "scnet",
       "models": [
         "GLM-5.3-Flash"
       ],
       "name": "国家超算互联网 SCNet",
-      "notes": "赠额用完自动扣现金余额：不充值、盯用量、用完前停用；0.1 元首单包可选购，须用专属 Key",
+      "notes": "赠额用完自动扣现金余额：不充值、盯用量、用完前停用；0.1 元首单包（6 款模型、每账号限购一次、30 天有效）可选购，须用专属 Key",
       "signup_url": "https://www.scnet.cn/home/subject/maas/index.html",
       "status": "verified",
       "verified_at": "2026-12-21"
     },
     {
       "base_url": null,
-      "deadline": "领取窗至 2026-12-31；领取后 30 天",
-      "free_quota": "新户 2500 万 tokens 免费体验（以控制台为准）",
+      "deadline": null,
+      "free_quota": "新户免费体验线索",
       "id": "chinamobile-moma",
       "models": [],
       "name": "中国移动 MoMA（移动云 MaaS）",
-      "notes": "候选未实测；第三方转述限流 3000 tokens/分钟（官方原文未直读），属实则不适合长上下文 agent 长请求，领取时在控制台核对限流与自动付费设置",
+      "notes": "候选未实测；入口复查时连接中断，请在移动云控制台核对领取窗口、限流与自动付费设置",
       "signup_url": "https://ecloud.10086.cn/portal/product/MaaS",
       "status": "candidate",
       "verified_at": null
     },
     {
       "base_url": "https://router.requesty.ai/v1",
-      "deadline": "无（免费层常驻，免费模型名单轮换）",
-      "free_quota": "免费层每天 200 次请求，免绑卡（零成本模型约 4 个，以模型库实时页为准）",
+      "deadline": null,
+      "free_quota": "免费层每天 200 次请求，免绑卡，模型名单轮换",
       "id": "requesty",
       "models": [],
       "name": "Requesty",
@@ -231,13 +231,13 @@
     },
     {
       "base_url": "https://api.bazaarlink.ai/v1",
-      "deadline": "无固定截止（免费模型轮换）",
-      "free_quota": "免费层每天 60 加权单位（长输入耗更多）、10 RPM、并发 2，免绑卡",
+      "deadline": null,
+      "free_quota": "无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡",
       "id": "bazaarlink",
       "models": [
-        "Qwen3.7 Flash",
-        "DeepSeek Flash Free",
-        "Nemotron 3.5 Lightning"
+        "qwen/qwen3.7-flash:free",
+        "deepseek/deepseek-flash-free:free",
+        "nvidia/nemotron-3.5-lightning-free:free"
       ],
       "name": "BazaarLink",
       "notes": "候选未实测；聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小",
@@ -247,8 +247,8 @@
     },
     {
       "base_url": "https://api.orcarouter.ai/v1",
-      "deadline": "无（免费模型轮换、能力可变）",
-      "free_quota": "免费两款模型每款每天 50 次请求（10 RPM），永不回落付费模型；低档另有单请求长度上限（数字未公布）",
+      "deadline": null,
+      "free_quota": "免费模型轮换，请先核对每日请求数、速率和单次长度限制",
       "id": "orcarouter",
       "models": [
         "deepseek/deepseek-v4.1-flash-1214-free",
@@ -262,8 +262,8 @@
     },
     {
       "base_url": "https://note3-prev-api.askdiandian.com",
-      "deadline": "免费体验中（未公布截止，官方称恢复收费前提前告知）",
-      "free_quota": "当前免费体验暂不收费；限流单 Key 每分钟 60 次、每分钟 150 万 tokens",
+      "deadline": null,
+      "free_quota": "免费体验线索",
       "id": "dots",
       "models": [
         "dots3-note-prev"
@@ -283,11 +283,11 @@
       "models": [
         "deepseek-v4.1-flash"
       ],
-      "free_quota": "每日 500 万 tokens（入+出合计，00:00 UTC 重置），无套餐无绑卡，2 并发",
+      "free_quota": "每日 500 万 tokens（入+出合计，00:00 UTC 即北京时间 08:00 重置），任意 5 小时最多 200 万 tokens，无需套餐或绑卡，2 并发",
       "deadline": "2027-03-30",
       "signup_url": "https://inferaft.com/",
       "notes": "2026-12-22实测：探针8/8、小任务2/2、费用$0，已入维护者Hermes快链第4位观察；绝不订阅（自动续费）不充值；数据条款未核清，只放非敏感活"
     }
   ],
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-24"
 }
