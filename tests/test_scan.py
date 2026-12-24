@@ -150,3 +150,15 @@ class ScanTests(unittest.TestCase):
         summary = scan.report({}, ledger(current))
         self.assertNotIn("<img", summary)
         self.assertNotIn("@example", summary)
+
+    def test_qiniu_full_deadline_changes_with_unchanged_faq(self):
+        url = next(iter(scan.SOURCES["qiniu-conatus"]))
+        page = (
+            "<p>每日 1 亿 Token 免费额度，额度用尽后直接报错</p>"
+            "<span>结束</span><time>2026 年 12 月 31 日 23:59</time>"
+            "<p>至 12 月 31 日推出</p>"
+        )
+        old = scan.observe("qiniu-conatus", url, {}, lambda _: page)
+        new = scan.observe("qiniu-conatus", url, old, lambda _: page.replace("23:59", "16:00"))
+        self.assertIn("结束 2026 年 12 月 31 日 16:00", new["evidence"]["额度/限制"])
+        self.assertNotEqual(old, new)

@@ -5,7 +5,7 @@ SOURCES = {
     "qiniu-conatus": {
         "https://www.qiniu.com/ai/free-models/conatus-2026": [
             r"每日\s*[\d.]+\s*[万亿]\s*Token\s*免费额度", r"额度用尽后.{0,20}报错",
-            r"\d+\s*月\s*\d+\s*日推出",
+            r"结束\s+\d{4}\s*年\s*\d+\s*月\s*\d+\s*日\s*\d{2}:\d{2}",
         ],
     },
     "tencent-tokenhub": {
