@@ -1,5 +1,5 @@
 {
-  "description": "免费大模型额度清单。verified_at 为仓库实测日期，updated_at 为资料整理日期。额度按记录当时的规则或控制台展示，未列明的限流、截止日及模型当前可用性以官方页和控制台为准。",
+  "description": "免费大模型额度清单。verified_at 为仓库实测日期，updated_at 为资料整理日期。额度按记录当时的规则或控制台展示，未列明的限流、截止日及模型当前可用性以官方页和控制台为准。 approved 为官网条款转正（未实测），candidate 为未核实。review 记录人工核查，自动观察见 scans.json。",
   "homepage": "https://github.com/wlkerwong-boop/free-llm-family-bucket",
   "license": "MIT",
   "name": "薅羊毛之免费tokens — 免费大模型额度数据",
@@ -113,7 +113,7 @@
         "ernie-light-dt-1.0"
       ],
       "name": "百度千帆",
-      "notes": "无「用完即停」开关，后付费保持关闭、盯用量；确认后付费未开通后再加入自动切换链；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
+      "notes": "官方新户清单未列实测 ID，当前新户可领性未核实；无「用完即停」开关，后付费保持关闭、盯用量；确认后付费未开通后再加入自动切换链；ernie-5.5-flash-preview 工具调用实测不过关，未收录",
       "signup_url": "https://console.bce.baidu.com/qianfan/overview",
       "status": "verified",
       "verified_at": "2026-12-19"
@@ -141,7 +141,7 @@
         "intern-s2"
       ],
       "name": "书生 Intern AI（上海 AI 实验室）",
-      "notes": "思考默认开、偏慢，适合后台批处理；工具调用7/8（给日期8/8）、摘要慢、写作陷入计数循环不过关；旧入口2027-01-26停用，之前须迁书生·端砚重取Key",
+      "notes": "思考默认开、偏慢，适合后台批处理；工具调用7/8（给日期8/8）、摘要慢、写作陷入计数循环不过关；旧入口2027-01-26停用，之前须迁书生·端砚重取Key；端砚公告称 2026 年 12 月起停止发放每月免费基础包，迁移后免费额度未核实，确认前停用",
       "signup_url": "https://intern-ai.org.cn/",
       "status": "verified",
       "verified_at": "2026-12-21",
@@ -178,18 +178,28 @@
     },
     {
       "base_url": null,
-      "deadline": null,
-      "free_quota": "MiniCPM-V-4.7 与 MiniCPM-OCR 限免线索",
+      "deadline": "未核实",
+      "free_quota": "新用户注册赠 100 积分；周期、重置未核实",
       "id": "modelbest",
       "models": [
         "MiniCPM-V-4.7",
         "MiniCPM-OCR"
       ],
       "name": "面壁 ModelBest",
-      "notes": "候选未实测；视觉模型，作看图/OCR 备选",
+      "notes": "未实测；模型仅为历史线索，限速、额外领取条件未核实。",
       "signup_url": "https://modelbest.cn/",
       "status": "candidate",
-      "verified_at": null
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "未核实",
+        "sources": [
+          "https://modelbest.cn/",
+          "https://platform.modelbest.cn/"
+        ],
+        "terms": "平台登录文案「新用户注册即送 100 积分，可免费体验千万级 Tokens」，额度中心另有领取入口。页面另有「自动续充」和绑卡配置文案，适用地区、默认状态未核实。",
+        "reason": "未核实 MiniCPM-V-4.7 / MiniCPM-OCR 当前限免及 API 适用范围，是否强制绑卡、续费和用尽扣费均未核实。"
+      }
     },
     {
       "base_url": "https://api.scnet.cn/api/llm/v1",
@@ -207,32 +217,53 @@
     },
     {
       "base_url": null,
-      "deadline": null,
-      "free_quota": "新户免费体验线索",
+      "deadline": "未核实",
+      "free_quota": "未核实（含周期与重置）",
       "id": "chinamobile-moma",
       "models": [],
       "name": "中国移动 MoMA（移动云 MaaS）",
-      "notes": "候选未实测；入口复查时连接中断，请在移动云控制台核对领取窗口、限流与自动付费设置",
+      "notes": "未实测；模型、限速、注册和领取条件未核实。",
       "signup_url": "https://ecloud.10086.cn/portal/product/MaaS",
       "status": "candidate",
-      "verified_at": null
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "未核实",
+        "sources": [
+          "https://saas.ecloud.10086.cn/ec/"
+        ],
+        "terms": "AI Store 分列「MoMA模型服务平台汇集超300款主流AI模型」和「AI Store免费体验专区」。原 signup_url 多次连接中断。",
+        "reason": "新户体验线索未获官方条款支持；绑卡、自动续费和超额扣费未核实。"
+      }
     },
     {
       "base_url": "https://router.requesty.ai/v1",
-      "deadline": null,
-      "free_quota": "免费层每天 200 次请求，免绑卡，模型名单轮换",
+      "deadline": "免费层不过期，模型轮换",
+      "free_quota": "新组织所有免费模型共享每天 200 次、20 RPM；每日重置，时刻和时区未核实",
       "id": "requesty",
       "models": [],
       "name": "Requesty",
-      "notes": "候选未实测；标 Training Permitted 的免费模型上游会用内容训练，避开这类模型、按 Key 关闭日志，只放非敏感活",
+      "notes": "未实测；仅用当日目录免费 ID，无免费锁。避开 Training Permitted，按 Key 关闭日志，只放非敏感活。",
       "signup_url": "https://www.requesty.ai/",
-      "status": "candidate",
-      "verified_at": null
+      "status": "approved",
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "转正",
+        "sources": [
+          "https://www.requesty.ai/free-models",
+          "https://www.requesty.ai/pricing",
+          "https://docs.requesty.ai/features/free-models.md",
+          "https://docs.requesty.ai/features/billing.md"
+        ],
+        "terms": "“zero balance and without a payment method” “return a rate limit error until the window resets” “Auto top-up needs a card.”",
+        "reason": "免费账号建 Key，无需支付方式或订阅，免费直连超限报错。零余额、不充值、不开 Auto top-up、不配付费回退，无付费订阅可续。"
+      }
     },
     {
       "base_url": "https://api.bazaarlink.ai/v1",
-      "deadline": null,
-      "free_quota": "无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM、并发 2，免绑卡",
+      "deadline": "结束日期未核实，模型轮换",
+      "free_quota": "无余额账号免费模型共享每天 60 加权单位（长输入耗更多，00:00 UTC 重置）、10 RPM（滚动 60 秒）、并发 2，另有 IP 限制",
       "id": "bazaarlink",
       "models": [
         "qwen/qwen3.7-flash:free",
@@ -240,39 +271,70 @@
         "nvidia/nemotron-3.5-lightning-free:free"
       ],
       "name": "BazaarLink",
-      "notes": "候选未实测；聚合网关，优先开 ZDR 零留存 Key，只放非敏感活；量小",
+      "notes": "未实测；只用目录当日免费模型，:free 仅为别名。优先开 ZDR 零留存 Key，只放非敏感活。",
       "signup_url": "https://bazaarlink.ai/free",
-      "status": "candidate",
-      "verified_at": null
+      "status": "approved",
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "转正",
+        "sources": [
+          "https://bazaarlink.ai/free",
+          "https://bazaarlink.ai/en/docs"
+        ],
+        "terms": "“No credit card, no waitlist” “No subscription required” “Without balance, over-quota requests return 429.”",
+        "reason": "注册取免费 Key，无需订阅或续费。仅限零余额、不充值、Key 禁用付费回退并发送 X-Free-Fallback: false；有余额且回退开启会转付费。"
+      }
     },
     {
       "base_url": "https://api.orcarouter.ai/v1",
-      "deadline": null,
-      "free_quota": "免费模型轮换，请先核对每日请求数、速率和单次长度限制",
+      "deadline": "在免费名单内有效，名单轮换",
+      "free_quota": "未充值档 50 次/日，10 RPM（固定窗口），00:00 UTC 重置；单次提示长度上限未公开，超长返回 400",
       "id": "orcarouter",
       "models": [
         "deepseek/deepseek-v4.1-flash-1214-free",
         "z-ai/glm-5.3-flash-free"
       ],
       "name": "OrcaRouter",
-      "notes": "候选未实测；须绑定有使用历史的 GitHub 账号解锁免费档；模型 ID 必须带 -free 后缀，去掉后缀按付费计费；官方称自身不保存不训练内容，上游按各自条款，只放非敏感活",
+      "notes": "未实测；GitHub 最短账号年龄未核实。删掉 -free 会计费，不回退到付费模型；上游按各自条款，只放非敏感活。",
       "signup_url": "https://www.orcarouter.ai/",
-      "status": "candidate",
-      "verified_at": null
+      "status": "approved",
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "转正",
+        "sources": [
+          "https://www.orcarouter.ai/offers",
+          "https://docs.orcarouter.ai/routing/free-models.md",
+          "https://api.orcarouter.ai/api/free-package/public"
+        ],
+        "terms": "“never touches your wallet” “not a subscription” “No card” ；公开 free_tier.tiers 的 min_paid_usd=0 档 rpm=10、rpd=50。",
+        "reason": "注册免卡，工作区所有者绑定有历史的 GitHub，免充值、无订阅续费；仅限目录零价 -free，超速返回 429。排除需卡的合作优惠。"
+      }
     },
     {
       "base_url": "https://note3-prev-api.askdiandian.com",
-      "deadline": null,
-      "free_quota": "免费体验线索",
+      "deadline": "未核实",
+      "free_quota": "dots3-note-prev 免费体验，每 Key 默认 60 RPM、150 万 TPM；总量、周期和重置未核实",
       "id": "dots",
       "models": [
         "dots3-note-prev"
       ],
       "name": "点点 AI dots 开放平台",
-      "notes": "候选未实测；官方文档确认支持工具调用（OpenAI 兼容 /v1/chat/completions，鉴权头为 api-key 而非 Bearer）；手机号验证码或小红书扫码登录",
+      "notes": "未实测；手机号验证码或小红书扫码登录，额外领取条件未核实；支持工具调用，鉴权头 api-key。",
       "signup_url": "https://dots.ai/platform",
       "status": "candidate",
-      "verified_at": null
+      "verified_at": null,
+      "review": {
+        "checked_at": "2026-12-24",
+        "decision": "未核实",
+        "sources": [
+          "https://dots.ai/platform/",
+          "https://dots.ai/platform/docs"
+        ],
+        "terms": "「当前免费体验，暂不收费。恢复收费前将通过官网及 API 页面提前告知。」",
+        "reason": "未核实绑卡、续费、恢复收费或超额后是否自动扣费。提前告知不能证明用完即停。"
+      }
     },
     {
       "id": "inferaft",

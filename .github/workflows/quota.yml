@@ -1,0 +1,39 @@
+name: 每日免费额度核查
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: quota-ledger
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s tests -v
+      - name: 扫描并发布差异摘要
+        run: |
+          python3 -B scan.py --summary "$RUNNER_TEMP/report.md" > /dev/null
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+      # Also reconcile an outstanding PR if the site reverts to the base snapshot.
+      - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8
+        with:
+          base: ${{ github.event.repository.default_branch }}
+          branch: automation/quota-ledger
+          add-paths: scans.json
+          commit-message: 更新官方免费额度观察台账
+          title: '[待人工审核] 官方免费额度、计费条款或页面状态变化'
+          body-path: ${{ runner.temp }}/report.md
