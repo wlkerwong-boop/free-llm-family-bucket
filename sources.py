@@ -69,7 +69,10 @@ SOURCES = {
     },
     "inferaft": {
         "https://inferaft.com/pricing": [
-            r"up to [\d.]+M tokens a day.{1,120}until [A-Za-z]+ \d+, \d{4}",
+            r"up to [\d.]+M tokens a day.{1,120}until [A-Za-z]+ \d+, \d{4}"
+            r"|Sign in with Google for up to [\d.]+M .{1,60} tokens a day through [A-Za-z]+ \d+ UTC,"
+            r" with up to [\d.]+M in any \d+ hours\. Limited to the first [\d,]+ workspaces,"
+            r" subject to capacity\. Standard limits resume [A-Za-z]+ \d+ UTC\.",
         ],
     },
     "modelbest": {"https://platform.modelbest.cn/": [r"新用户注册即送\s*\d+\s*积分"]},
