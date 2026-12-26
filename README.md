@@ -140,6 +140,43 @@ AI 助手干活要消耗一种叫 tokens 的东西，相当于油。这个仓库
 | [BazaarLink](https://bazaarlink.ai/free) | 注册取免费 Key，免费模型共享每日 60 加权单位，长输入耗更多，UTC 00:00 重置，10 RPM、并发 2，另有 IP 限制，截止日未核实 | 零余额超限返回 429。**有余额且回退开启会转付费**，在 Key 设置关闭并发送 `X-Free-Fallback: false`。按[文档](https://bazaarlink.ai/en/docs)核对当日目录，`:free` 只是别名，优先开 ZDR 零留存 Key |
 | [OrcaRouter](https://www.orcarouter.ai/offers) | 注册后工作区所有者绑定有历史的 GitHub，最低账号年龄未核实。[零充值档](https://api.orcarouter.ai/api/free-package/public)每日 50 次、10 RPM，固定窗口，UTC 00:00 重置 | 仅用[目录零价且带 -free 的模型](https://docs.orcarouter.ai/routing/free-models.md)，在名单内有效，去掉后缀即计费。超速 429，单次提示长度上限未公开，超长 400。跳过需卡的合作优惠，上游按各自条款 |
 
+#### 三家接入实测清单（未实测）
+
+名单取自 [providers.json](providers.json) 中的三条 `approved` 记录，`verified_at` 均为空。下列官方链接统一查阅于 **2026-12-26**。模型列表为当日公开快照，后续验证前须重新核价。本次未注册、未申请或使用密钥、未发送推理请求。
+
+**Requesty（未实测）**
+
+- 接入：[免费账号](https://www.requesty.ai/free-models)的 Requesty API Key，按 [OpenAI 兼容示例](https://docs.requesty.ai/quickstart.md)用 Bearer 鉴权，POST `https://router.requesty.ai/v1/chat/completions`。
+- 选模：[公开目录](https://router.requesty.ai/v1/models)中 `input_price`、`output_price` 同为 0 的模型有 `google/gemma-4-31b-it`、`nvidia/nemotron-3-ultra-550b-a55b`、`nvidia/nemotron-3.5-lightning-30b-a3b`、`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`。后三款标有 `data_used_for_training=true`，排除。首款仍有 `data_retention=true`，只用公开测试句。
+- 限额与失败：[新组织共享 200 次/日、20 RPM](https://docs.requesty.ai/features/free-models.md)，重置时区未核实。直连原 ID，无 `:free` 后缀，关闭[自动充值](https://docs.requesty.ai/features/billing.md)。404 重新查目录，429 查[错误来源](https://docs.requesty.ai/features/error-codes.md)，组织额度耗尽则等窗口重置。
+
+**BazaarLink（未实测）**
+
+- 接入：[免费账号](https://bazaarlink.ai/free)的标准 API Key，按 [OpenAI 兼容文档](https://bazaarlink.ai/en/docs)用 Bearer 鉴权，POST `https://api.bazaarlink.ai/v1/chat/completions`。关闭 Key 的付费回退，并额外发送 `X-Free-Fallback: false`。
+- 选模：[免费目录](https://bazaarlink.ai/free)列出 `qwen/qwen3.7-flash`、`deepseek/deepseek-flash-free`、`stealth/glyph-cluster`、`nvidia/nemotron-3.5-lightning-free`、`reflection/beam-contributor`。使用在列原 ID，追加 `:free` 无法让付费模型免费。
+- 限额与失败：[零余额账号共享](https://bazaarlink.ai/free)每日 60 加权单位（长输入多耗，UTC 00:00 重置）、滚动 60 秒 10 次、并发 2，另有 IP 限制和全站 20 RPM 上限，截止日未核实。[超额规则](https://bazaarlink.ai/en/docs)规定零余额超额返回 429，按 Retry-After 或重置时间等待。响应出现 `x-bl-free-fallback: daily` 或 `rpm` 表示转付费，立即停用并核账。
+
+**OrcaRouter（未实测）**
+
+- 接入：[工作区所有者须关联有历史的 GitHub 账号](https://www.orcarouter.ai/offers)，最低账号年龄未核实。按 [OpenAI 兼容示例](https://docs.orcarouter.ai/getting-started/quickstart.md)用 OrcaRouter API Key 做 Bearer 鉴权，POST `https://api.orcarouter.ai/v1/chat/completions`。
+- 选模：[公开免费档](https://api.orcarouter.ai/api/free-package/public)的 `free_alias` 为 `deepseek/deepseek-v4.1-flash-1214-free`、`z-ai/glm-5.3-flash-free`。按[免费模型规则](https://docs.orcarouter.ai/routing/free-models.md)再次确认目录价格全零并保留 `-free`，去掉后缀会计费。
+- 限额与失败：[零充值档](https://api.orcarouter.ai/api/free-package/public) 50 次/日、10 RPM，固定窗口，UTC 00:00 换日。按[错误明细](https://docs.orcarouter.ai/routing/free-models.md)区分 429：`err_free_rate` 有 `retry_after_seconds` 则等指定秒数，无则上游拥塞，稍后再试；`err_free_access_denied` 停止并核对资格。400 `err_free_prompt_cap` 须缩短输入，具体上限未公开。
+
+**最小验证步骤（每家单独执行，未实测）**
+
+1. 按上表核对资格、余额、剩余免费额度和回退开关，记录测试前用量。无法确认免费条件就停止。关闭客户端重试和自动换线。
+2. 选一家，使用上文对应的 POST 地址和请求头（BazaarLink 必加防回退头）。按以下结构仅发一次非流式请求，替换两个占位符。
+
+```http
+Authorization: Bearer <该平台的 API Key>
+Content-Type: application/json
+
+{"model":"<已复核的免费 ID>","messages":[{"role":"user","content":"只回复 OK"}],"stream":false}
+```
+
+3. 按各家接入示例检查 HTTP 200、JSON 无错误、`choices[0].message.content` 为预期的 `OK`，再核对实际路由、用量和账单确认为免费。记录日期、平台、模型、状态码和用量变化，隐去密钥。账单待出或路由不明时保留未实测标记。
+4. 非 200、超时、错误体、空回复、回复不符或转付费均判本轮失败。401/403 核对鉴权和权限，402 停止核账，限流按上文处理。网络异常或 5xx 先查用量，避免重复请求。无需主动耗尽额度测试限流。
+
 ### 未核实（3 家，暂不接入）
 
 - [面壁 ModelBest](https://platform.modelbest.cn/) 登录文案称新用户注册送 100 积分，另有绑卡和自动续充配置。MiniCPM-V-4.7 与 MiniCPM-OCR 限免、周期、有效期、限速及扣费条件未核实。

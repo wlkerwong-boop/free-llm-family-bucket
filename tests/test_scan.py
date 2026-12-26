@@ -22,6 +22,21 @@ def ledger(record):
 
 
 class ScanTests(unittest.TestCase):
+    def test_inferaft_temporary_limits(self):
+        url = "https://inferaft.com/pricing"
+        promo = (
+            "Sign in with Google for up to 10M DeepSeek V4.1 Flash tokens a day through Jan 8 UTC, "
+            "with up to 4M in any 5 hours. Limited to the first 25,000 workspaces, "
+            "subject to capacity. Standard limits resume Jan 9 UTC."
+        )
+        standard = "up to 5M tokens a day and up to 2M in any 5 hours, until March 30, 2027"
+        for terms in (standard, promo):
+            record = scan.observe("inferaft", url, {}, lambda _: terms)
+            self.assertEqual(record["evidence"]["额度/限制"], [terms])
+        partial = scan.observe("inferaft", url, record, lambda _: promo.split(" Limited")[0])
+        self.assertEqual(partial["status"], scan.FAILED)
+        self.assertEqual(partial["evidence"], record["evidence"])
+
     def test_html_and_noise(self):
         before = pricing(SAMPLE)
         self.assertEqual(before["evidence"]["额度/限制"], ["200 requests per day"])
