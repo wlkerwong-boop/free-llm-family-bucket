@@ -6,7 +6,7 @@
   "providers": [
     {
       "base_url": "https://api.qnaigc.com/v1",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-31",
       "free_quota": "实名未充值每日 1 亿 Token（输入输出合计，同账号共享，每日 0 点重置）",
       "id": "qiniu-conatus",
       "models": [
@@ -203,7 +203,7 @@
     },
     {
       "base_url": "https://api.scnet.cn/api/llm/v1",
-      "deadline": "注册截止 2026-12-31",
+      "deadline": "注册截止 2027-02-28",
       "free_quota": "新客送 1000 万 tokens（到账后 30 天有效，实际模型以到账为准）",
       "id": "scnet",
       "models": [
