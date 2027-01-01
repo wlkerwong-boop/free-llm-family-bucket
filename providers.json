@@ -339,17 +339,17 @@
     {
       "id": "inferaft",
       "name": "Inferaft",
-      "status": "verified",
+      "status": "ended",
       "verified_at": "2026-12-22",
       "base_url": "https://inferaft.com/v1",
       "models": [
         "deepseek-v4.1-flash"
       ],
-      "free_quota": "每日 500 万 tokens（入+出合计，00:00 UTC 即北京时间 08:00 重置），任意 5 小时最多 200 万 tokens，无需套餐或绑卡，2 并发",
-      "deadline": "2027-03-30",
+      "free_quota": "已结束：原每日500万tokens，官方定价页2027-01-01复核明示免费每日额度已于2026-12-30结束，现须预付credits或订阅",
+      "deadline": "2026-12-30",
       "signup_url": "https://inferaft.com/",
-      "notes": "2026-12-22实测：探针8/8、小任务2/2、费用$0，已入维护者Hermes快链第4位观察；绝不订阅（自动续费）不充值；数据条款未核清，只放非敏感活"
+      "notes": "2026-12-22实测探针8/8小任务2/2费用$0（停免前）；不要再按免费渠道注册，未绑卡未充值不会扣费"
     }
   ],
-  "updated_at": "2026-12-24"
+  "updated_at": "2027-01-01"
 }
