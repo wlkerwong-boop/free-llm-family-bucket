@@ -349,6 +349,20 @@
       "deadline": "2026-12-30",
       "signup_url": "https://inferaft.com/",
       "notes": "2026-12-22实测探针8/8小任务2/2费用$0（停免前）；不要再按免费渠道注册，未绑卡未充值不会扣费"
+    },
+    {
+      "id": "arka",
+      "name": "Arka API (BuildItOmi)",
+      "status": "unverified",
+      "verified_at": null,
+      "base_url": "https://api.builditomi.com/v1",
+      "models": [
+        "arka-1.3-max"
+      ],
+      "free_quota": "每账号一次性1000万tokens（输入+输出），不过期不重置，免绑卡（官方2027-01-02直读）",
+      "deadline": null,
+      "signup_url": "https://arka.builditomi.com/keys",
+      "notes": "未接入实测；官方称支持工具调用、零留存；超额后从预付余额扣，不充值不扣费；英语为主，大陆账号能否注册未实测"
     }
   ],
   "updated_at": "2027-01-01"
