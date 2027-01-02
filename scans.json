@@ -1,7 +1,8 @@
 {
   "agnes": {
     "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs": {
-      "status": "待人工复核",
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款",
       "evidence": {
         "额度线索": [],
         "绑卡": [],
@@ -12,6 +13,15 @@
         "额度/限制": [
           "免费用户受 RPM（每分钟请求数）限制，即每分钟的请求数量可能会受到限制",
           "核心 AI 模型可以无限期免费使用"
+        ]
+      },
+      "待核实片段": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          "的使用情况？ 你可以在仪表板的”Usage”或”Billing”中查看你的请求使用情况、限制和相关详情。 7. 为什么 API 响应很慢？ 响",
+          "频模型按输出分辨率、输出视频时长、输入视频时长及超额参考图片计费。 刊例价、当前优惠价和具体计费公式请以 中国站模型定价页 为准。A",
+          "额型计划，存量用户保留原有权益，模型范围、配额和扣费规则与 Agent Plan 不同。详见 订阅计划 。 5. 如何订阅？ 登录 "
         ]
       }
     }
@@ -129,14 +139,20 @@
     "https://bazaarlink.ai/free": {
       "status": "待人工复核",
       "evidence": {
-        "额度线索": [],
+        "额度线索": [
+          "lowance also goes up to 120 units a day. Add credit → Monthly plan From US$20 a",
+          "requests per minute and 60 units a day, shared across all free models. Longer "
+        ],
         "绑卡": [
+          " free models, no credit card. Accounts without credit get 10 request",
+          "ern sends the character card and the earlier conversation with every",
           "ign in Free — No Credit Card Required Free LLM API Start with free m",
           "r 60 seconds. No credit card, no waitlist. Choose a listed model Use",
           "rt for Free — No Credit Card Only enabled free models are listed. Li"
         ],
         "扣费/续费": [
           "e key, many models · No subscription required. Product Models Rankings AI Vi",
+          "re than the free limit? Pay as you go Add credit and the same key works with ",
           "se may continue only if paid fallback is enabled for the key and the account "
         ],
         "额度/限制": [
@@ -176,6 +192,7 @@
           " successful queries are charged). The search succeeds but the model ult",
           " successful queries are charged; all failures return 503 without a char",
           " was exhausted; contact billing. insufficient_credits A prepaid user or",
+          ".7-flash:free) is never charged and returns 429 once the free quota is ",
           ".cost is the USD amount charged for the request. A response with 0 outp",
           "DR key mode is stricter Billing and operations usage records: token cou",
           "a event before the end. Billing Cost per request = model cost + web sea",
@@ -199,8 +216,10 @@
           "ed models, budgets, and billing in one place. The organization owns the",
           "ed out Machine-readable billing codes A 402 response can represent diff",
           "ed. Try again later. No charge; the model is not called 402 insufficie",
+          "ee within the quota and billed at the listed price beyond it when the ",
           "es return 503 without a charge. time_range day , week , month , year (",
           "f the model's own token charge. A query that falls back to the web sea",
+          "free is free first, and billed at the listed price beyond the quota wh",
           "h and incurs one search charge; search_queries is charged per query. S",
           "hows them separately in billing. Reading Reasoning Tokens from Response",
           "ice). Platform fees are charged at top-up (deposit): a 10% transaction ",
@@ -211,10 +230,12 @@
           "inking tokens are still billed. On any other model BazaarLink does not",
           "instead of switching to paid routing -H \"X-Free-Fallback: false\" Organizatio",
           "ire by itself. Usage is billed to the user's BazaarLink balance. If th",
+          "is used up and is never charged. To make sure you are never charged, us",
           "lled in USD. Self-serve pay-as-you-go top-ups; enterprises may arrange monthl",
           "llowance, each query is billed from the Data API price table (see GET ",
           "llowed models, budgets, billing, reports, settings, and emergency brake",
           "locked requests are not billed — you are not charged for a rejected re",
+          "make sure you are never charged, use the ID with :free. The plain ID wi",
           "nal tax ID. For monthly billing or a quotation, contact enterprise sale",
           "nt. Try again later. No charge 400 invalid_web_search_options Invalid ",
           "o authorized — usage is billed to that user's balance, not yours. 1 2 ",
@@ -276,44 +297,6 @@
         "额度/限制": [
           "rpm:60,tpm:15e5",
           "当前免费体验，暂不收费。恢复收费前将通过官网及 API 页面提前告知"
-        ]
-      }
-    }
-  },
-  "inferaft": {
-    "https://inferaft.com/pricing": {
-      "status": "待人工复核",
-      "evidence": {
-        "额度线索": [],
-        "绑卡": [
-          "0 packs, bought once by card. Credits work on every text model. A re",
-          "DC or USDT instead of a card Every plan, side by side The same catal",
-          "ay, and can I cancel? + Card payment is handled by Paddle, our merch",
-          "for text models. Pay by card, USDC or USDT. $ 5 ≈ $15 Estimated at l",
-          "for text models. Pay by card, USDC or USDT. Buy credits Lite $ 10 Mo",
-          "to another provider. No card? Pay for a plan with USDC or USDT Reque",
-          "with Google sign-in. No card needed. Up to 4M tokens in any 5 hours."
-        ],
-        "扣费/续费": [
-          " This shows the maximum charge; completed-request accounting can only ",
-          " request Current offers Pay as you go $ 5 No subscription ≈ $15 Estimated at ",
-          ", available credits are charged at the credit rate. Qwen 3.8 27B ↗ per ",
-          "120 seconds for a slot. Pay as you go Choose a one-time credit pack for text ",
-          "cancelling stops future renewals and the current term keeps its allowanc",
-          "f record. Subscriptions renew monthly until canceled. You keep access",
-          "f record. Subscriptions renew monthly until you cancel; cancelling st",
-          "ices $10 of credits, no subscription Buy credits $ 20 ≈ $58 Estimated at lis",
-          "ices $20 of credits, no subscription Buy credits $ 50 ≈ $146 Estimated at li",
-          "ices $50 of credits, no subscription Buy credits Pay with USDC or USDT inste",
-          "ormat is in every plan. Pay as you go Qwen + GLM · Discount Compare plans Per",
-          "our merchant of record. Subscriptions renew monthly until canceled. You keep ",
-          "our merchant of record. Subscriptions renew monthly until you cancel; cancell",
-          "rices $5 of credits, no subscription Buy credits $ 10 ≈ $29 Estimated at lis",
-          "rs Pay as you go $ 5 No subscription ≈ $15 Estimated at list prices Choose a",
-          "s Output tokens Maximum charge per request $0.012236 25,200 input · 80"
-        ],
-        "额度/限制": [
-          "Sign in with Google for up to 10M DeepSeek V4.1 Flash tokens a day through Jan 8 UTC, with up to 4M in any 5 hours. Limited to the first 25,000 workspaces, subject to capacity. Standard limits resume Jan 9 UTC."
         ]
       }
     }
@@ -621,7 +604,7 @@
         ],
         "额度/限制": [
           "每日 1 亿 Token 免费额度",
-          "结束 2026 年 12 月 31 日 23:59",
+          "结束 2027 年 1 月 31 日 23:59",
           "额度用尽后调用将直接报错"
         ]
       }
@@ -812,7 +795,7 @@
           "为按月订阅模式，用户在订阅期内可随时取消次月自动续费。订阅服务一经购买并生效，不支持中途退款。如因平台原因（服务持续不可用超过24小"
         ],
         "额度/限制": [
-          "2026年8月13日 00:00 – 2026年12月31日 23:59",
+          "2026年8月13日 00:00 – 2027年2月28日 23:59",
           "免费领1000万Tokens",
           "赠送 token 优先使用，用完后将自动扣减现金余额"
         ]
@@ -821,13 +804,24 @@
   },
   "sensenova": {
     "https://www.sensenova.cn/token-plan": {
-      "status": "待人工复核",
+      "status": "未核实/扫描失败",
+      "reason": "缺少额度或关键条款",
       "evidence": {
         "额度线索": [],
         "绑卡": [],
         "扣费/续费": [],
         "额度/限制": [
           "Free · 公测 限时放量 ¥ 0 /月"
+        ]
+      },
+      "待核实片段": {
+        "额度线索": [],
+        "绑卡": [],
+        "扣费/续费": [
+          "+ 进入「控制台 → 账户总览」，点击「到期自动续费」旁的「管理」，即可开启或关闭。关闭后，本期权益仍可使用至到期。 想换更高档的套",
+          "前沿 AI 触手可及，让创意尽情发挥 01 / SUBSCRIPTION PLANS 选择适合你的 Token Plan 套餐加载中... 02 / P",
+          "吗？ + 套餐权益一经生效，不支持退款。如遇重复扣款、支付成功但最终开通失败等异常，请通过「 问题反馈表单 」联系我们核查处理。 坚",
+          "填写 问题反馈表单 。 在哪里可以开启或关闭自动续费？ + 进入「控制台 → 账户总览」，点击「到期自动续费」旁的「管理」，即可开启"
         ]
       }
     }
